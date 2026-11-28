@@ -1,0 +1,64 @@
+# ---------------------------------------------------------------------------
+# Absentee AI — factory settings
+# Edit this file to match your factory. Every script reads it.
+# ---------------------------------------------------------------------------
+
+factory_name: "Demo Sweater Factory Ltd."
+timezone: "Asia/Dhaka"          # all dates/times are Dhaka local time (UTC+6)
+
+# Shifts. start/end are HH:MM. A shift may cross midnight (Night).
+# Each punch is assigned to a "work date" using the shift start:
+# punches from (start - 4h) until (start + 20h) belong to that day.
+shifts:
+  General:
+    start: "08:00"
+    end: "17:00"
+    break_minutes: 60           # lunch 13:00-14:00 (not punched)
+  Night:
+    start: "20:00"
+    end: "05:00"
+    break_minutes: 60
+
+late_threshold_minutes: 10      # late = first IN more than this after shift start
+weekly_off_day: "Friday"        # work week is Saturday-Thursday
+payday_working_day: 7           # salary paid on the Nth working day of each month
+standard_hours_per_day: 8       # used for the overtime calculation
+
+# Required headcount per line. Lines not listed use
+#   round(active employees on the line x default_required_ratio)
+default_required_ratio: 0.92
+required_headcount: {}
+#  L1: 24
+#  K1: 30
+
+# Overtime: OT hours = predicted absent x standard hours x coverage factor
+# (coverage factor = share of absent people's work that must be covered by OT)
+ot_coverage_factor: 0.6
+
+# Colour bands for the headcount gap (gap as % of required)
+gap_amber_pct: 0      # below required at all -> amber
+gap_red_pct: 5        # more than 5% below required -> red
+
+# Model settings
+backtest_working_days: 30       # hold-out window for every backtest
+forecast_working_days: 7        # headcount / overtime horizon
+attrition_horizon_days: 60
+top_n_people: 100               # rows kept in each person-level JSON list
+
+# Districts treated as "near" the factory (used for Eid return)
+near_districts: ["Dhaka", "Gazipur", "Narayanganj", "Narsingdi", "Manikganj", "Munshiganj"]
+
+# ---------------------------------------------------------------------------
+# Demo / test data. Set demo.enabled to false when real data is used.
+# ---------------------------------------------------------------------------
+demo:
+  enabled: true
+  seed: 42
+  start_date: "2024-11-30"      # first day of synthetic history
+  employees: 800                # target active headcount
+  # The first (bootstrap) run stops this many working days before yesterday,
+  # so you can test the on-screen import with "the next 7 days" of test data.
+  holdback_working_days: 7
+  # If true, the nightly run adds synthetic punches up to yesterday by itself
+  # (keeps the demo "live" without uploads). Leave false for the import test.
+  auto_extend: false

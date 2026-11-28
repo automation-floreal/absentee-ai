@@ -1,0 +1,1125 @@
+emp_id,name,department,line,designation,shift,gender,join_date,resign_date,home_district
+E10002,Sabbir Khatun,Knitting,K1,Knitting Operator,Night,M,2024-12-17,,Kurigram
+E10005,Lipi Hossain,Knitting,K2,Knitting Operator,Night,F,2022-08-29,,Mymensingh
+E10006,Masud Hossain,Knitting,K3,Knitting Operator,General,M,2021-12-02,,Kurigram
+E10009,Shakil Prodhan,Knitting,K4,Knitting Operator,General,M,2022-11-14,2025-03-08,Gazipur
+E10010,Babul Sheikh,Knitting,K4,Knitting Operator,General,M,2025-03-22,,Netrokona
+E10011,Taslima Bhuiyan,Knitting,K1,Knitting Operator,General,F,2018-07-20,,Manikganj
+E10014,Jahid Hossain,Knitting,K2,Knitting Operator,Night,M,2020-06-07,,Tangail
+E10016,Nayeem Talukder,Knitting,K3,Knitting Operator,Night,M,2022-07-10,,Gaibandha
+E10018,Nayeem Ahmed,Knitting,K4,Supervisor,General,M,2022-09-07,,Rangpur
+E10020,Shathi Bhuiyan,Knitting,K1,Knitting Operator,General,F,2024-06-07,,Jamalpur
+E10022,Nayeem Bhuiyan,Knitting,K2,Knitting Operator,General,M,2021-09-21,2024-12-14,Kishoreganj
+E10023,Shakil Ahmed,Knitting,K2,Knitting Operator,General,M,2024-12-25,,Gazipur
+E10025,Rubel Akter,Knitting,K3,Knitting Operator,Night,M,2017-08-03,,Bogura
+E10027,Karim Khan,Knitting,K4,Knitting Operator,Night,M,2020-08-17,2026-03-07,Barishal
+E10028,Sabbir Talukder,Knitting,K4,Helper,Night,M,2026-03-13,,Nilphamari
+E10032,Monir Talukder,Knitting,K1,Knitting Operator,General,M,2021-01-23,,Gaibandha
+E10035,Nasrin Hossain,Knitting,K2,Knitting Operator,General,F,2023-08-24,2025-10-06,Bogura
+E10036,Liton Rahman,Knitting,K2,Knitting Operator,General,M,2025-11-03,2026-08-25,Bogura
+E10037,Rakib Mollah,Knitting,K2,Knitting Operator,General,M,2026-09-19,,Sherpur
+E10040,Taslima Hossain,Knitting,K3,Helper,General,F,2024-08-24,2026-01-28,Gazipur
+E10041,Rina Sheikh,Knitting,K3,Knitting Operator,General,F,2026-02-14,2026-08-12,Gaibandha
+E10042,Arif Mollah,Knitting,K3,Knitting Operator,General,M,2026-09-05,,Narayanganj
+E10045,Alamgir Prodhan,Knitting,K4,Helper,Night,M,2020-03-08,2026-07-16,Gazipur
+E10046,Sabbir Sarker,Knitting,K4,Supervisor,Night,M,2026-08-10,,Mymensingh
+E10047,Kamal Mia,Knitting,K1,Knitting Operator,Night,M,2023-10-02,,Jamalpur
+E10048,Rubel Prodhan,Knitting,K2,Knitting Operator,General,M,2021-11-06,,Netrokona
+E10053,Sohel Mondal,Knitting,K3,Knitting Operator,General,M,2023-04-30,,Bogura
+E10055,Monir Prodhan,Knitting,K4,Knitting Operator,General,M,2020-12-23,2026-07-10,Dinajpur
+E10056,Shakil Begum,Knitting,K4,Knitting Operator,General,M,2026-07-30,,Tangail
+E10061,Karim Khan,Knitting,K1,Knitting Operator,Night,M,2024-09-28,2025-03-02,Faridpur
+E10062,Liton Islam,Knitting,K1,Knitting Operator,Night,M,2025-03-05,2025-10-29,Narayanganj
+E10063,Masud Akter,Knitting,K1,Knitting Operator,Night,M,2025-11-07,2026-08-13,Dhaka
+E10064,Habib Biswas,Knitting,K1,Knitting Operator,Night,M,2026-08-16,,Bogura
+E10068,Nayeem Prodhan,Knitting,K2,Knitting Operator,Night,M,2024-03-24,2024-12-19,Faridpur
+E10069,Mizan Prodhan,Knitting,K2,Knitting Operator,Night,M,2024-12-26,2026-04-18,Cumilla
+E10070,Hasan Hossain,Knitting,K2,Knitting Operator,Night,M,2026-05-05,,Kishoreganj
+E10072,Faruk Biswas,Knitting,K3,Knitting Operator,General,M,2020-05-19,2026-09-14,Rangpur
+E10073,Monir Akter,Knitting,K3,Knitting Operator,General,M,2026-09-22,,Rangpur
+E10077,Rupa Biswas,Knitting,K4,Knitting Operator,General,F,2024-05-25,,Narayanganj
+E10078,Alamgir Mondal,Knitting,K1,Knitting Operator,General,M,2022-05-15,2026-06-17,Rangpur
+E10079,Jesmin Mia,Knitting,K1,Helper,General,F,2026-06-24,,Gaibandha
+E10081,Kamal Bhuiyan,Knitting,K2,Supervisor,Night,M,2024-06-20,,Faridpur
+E10086,Monir Biswas,Knitting,K3,Knitting Operator,Night,M,2023-02-20,,Kishoreganj
+E10088,Arif Ahmed,Knitting,K4,Knitting Operator,General,M,2020-07-01,2026-04-24,Dhaka
+E10089,Babul Mia,Knitting,K4,Knitting Operator,General,M,2026-05-02,2026-10-28,Mymensingh
+E10090,Babul Howlader,Knitting,K4,Supervisor,General,M,2026-11-04,,Bhola
+E10092,Mizan Bhuiyan,Knitting,K1,Knitting Operator,General,M,2019-10-02,,Nilphamari
+E10094,Habib Begum,Knitting,K2,Helper,General,M,2022-04-12,,Bhola
+E10098,Shakil Chowdhury,Knitting,K3,Knitting Operator,Night,M,2019-10-30,,Rangpur
+E10101,Habib Islam,Knitting,K4,Knitting Operator,Night,M,2023-01-20,,Gazipur
+E10104,Rubel Mollah,Knitting,K1,Knitting Operator,General,M,2021-10-17,2025-06-13,Kurigram
+E10105,Hasan Akter,Knitting,K1,Knitting Operator,General,M,2025-06-16,,Rangpur
+E10106,Masud Talukder,Knitting,K2,Knitting Operator,General,M,2022-11-15,,Bogura
+E10110,Rupa Talukder,Knitting,K3,Knitting Operator,General,F,2022-12-29,2026-06-21,Sherpur
+E10111,Rina Akter,Knitting,K3,Knitting Operator,General,F,2026-06-28,,Jamalpur
+E10112,Nayeem Biswas,Knitting,K4,Knitting Operator,Night,M,2021-06-09,2025-03-28,Tangail
+E10113,Babul Sarker,Knitting,K4,Knitting Operator,Night,M,2025-04-23,2025-11-19,Gaibandha
+E10114,Rasel Akter,Knitting,K4,Knitting Operator,Night,M,2025-12-04,2026-06-04,Narsingdi
+E10115,Rina Islam,Knitting,K4,Knitting Operator,Night,F,2026-06-29,,Sirajganj
+E10116,Rahim Bhuiyan,Knitting,K1,Knitting Operator,Night,M,2020-12-09,,Mymensingh
+E10117,Monir Mondal,Knitting,K2,Knitting Operator,General,M,2022-11-21,2026-10-26,Mymensingh
+E10118,Jamal Howlader,Knitting,K2,Knitting Operator,General,M,2026-11-19,,Gazipur
+E10119,Arif Akter,Knitting,K3,Knitting Operator,General,M,2024-08-16,,Nilphamari
+E10120,Kamal Sheikh,Knitting,K4,Knitting Operator,General,M,2022-05-06,,Narayanganj
+E10122,Jamal Khan,Knitting,K1,Knitting Operator,Night,M,2023-11-08,2025-02-15,Dhaka
+E10123,Rasel Begum,Knitting,K1,Knitting Operator,Night,M,2025-03-02,2025-09-17,Manikganj
+E10124,Shohag Rahman,Knitting,K1,Knitting Operator,Night,M,2025-10-06,,Gaibandha
+E10125,Shakil Chowdhury,Knitting,K2,Supervisor,Night,M,2019-02-06,,Bogura
+E10127,Shakil Hossain,Knitting,K3,Knitting Operator,General,M,2023-09-04,,Narsingdi
+E10128,Liton Khan,Knitting,K4,Knitting Operator,General,M,2021-02-17,,Nilphamari
+E10130,Faruk Chowdhury,Knitting,K1,Knitting Operator,General,M,2022-12-02,2025-05-11,Sherpur
+E10131,Rakib Howlader,Knitting,K1,Knitting Operator,General,M,2025-06-06,,Cumilla
+E10134,Nayeem Islam,Knitting,K2,Knitting Operator,Night,M,2022-08-19,,Mymensingh
+E10135,Jamal Bhuiyan,Knitting,K3,Knitting Operator,Night,M,2024-07-02,,Mymensingh
+E10138,Sabbir Hossain,Knitting,K4,Knitting Operator,General,M,2024-09-26,2026-07-04,Rangpur
+E10139,Jahid Akter,Knitting,K4,Knitting Operator,General,M,2026-07-21,,Narsingdi
+E10140,Morjina Khatun,Knitting,K1,Supervisor,General,F,2020-01-27,,Narayanganj
+E10141,Sohel Mondal,Knitting,K2,Knitting Operator,General,M,2021-07-30,,Netrokona
+E10142,Rubel Akter,Knitting,K3,Knitting Operator,Night,M,2019-02-23,,Kishoreganj
+E10143,Nayeem Uddin,Knitting,K4,Knitting Operator,Night,M,2022-08-15,2025-02-12,Cumilla
+E10144,Shohag Bhuiyan,Knitting,K4,Knitting Operator,Night,M,2025-02-18,,Mymensingh
+E10146,Shohag Biswas,Knitting,K1,Supervisor,General,M,2020-08-21,,Bhola
+E10151,Rasel Bhuiyan,Knitting,K2,Knitting Operator,General,M,2024-08-31,2026-08-05,Sirajganj
+E10152,Rahim Mondal,Knitting,K2,Supervisor,General,M,2026-08-23,,Kurigram
+E10153,Jahid Khatun,Knitting,K3,Helper,General,M,2022-06-17,,Kishoreganj
+E10157,Kamal Bhuiyan,Knitting,K4,Knitting Operator,Night,M,2022-08-21,2026-01-02,Gaibandha
+E10158,Mizan Howlader,Knitting,K4,Knitting Operator,Night,M,2026-01-19,,Noakhali
+E10159,Mizan Akter,Knitting,K1,Knitting Operator,Night,M,2021-09-08,,Tangail
+E10161,Rubel Biswas,Knitting,K2,Knitting Operator,General,M,2021-11-13,,Dinajpur
+E10163,Rasel Sheikh,Knitting,K3,Knitting Operator,General,M,2023-11-10,,Dhaka
+E10164,Rakib Khatun,Knitting,K4,Knitting Operator,General,M,2024-07-20,,Sherpur
+E10167,Masud Rahman,Knitting,K1,Knitting Operator,Night,M,2022-11-25,,Kurigram
+E10170,Tanvir Mia,Knitting,K2,Supervisor,Night,M,2022-10-13,,Bogura
+E10172,Shirin Begum,Knitting,K3,Knitting Operator,General,F,2021-05-21,,Kurigram
+E10173,Masud Sheikh,Knitting,K4,Knitting Operator,General,M,2018-12-07,2025-11-21,Bogura
+E10174,Fatema Islam,Knitting,K4,Helper,General,F,2025-12-08,,Nilphamari
+E10176,Kamal Bhuiyan,Knitting,K1,Knitting Operator,General,M,2024-03-06,,Tangail
+E10178,Shakil Uddin,Knitting,K2,Knitting Operator,Night,M,2018-12-03,,Dhaka
+E10179,Karim Rahman,Knitting,K3,Knitting Operator,Night,M,2020-08-25,,Sirajganj
+E10181,Sumaiya Akter,Knitting,K4,Knitting Operator,General,F,2019-06-28,,Narayanganj
+E10185,Shakil Talukder,Knitting,K1,Knitting Operator,General,M,2022-02-22,,Gazipur
+E10186,Jamal Khatun,Knitting,K2,Knitting Operator,General,M,2024-06-16,,Kishoreganj
+E10187,Khadiza Begum,Knitting,K3,Knitting Operator,Night,F,2023-09-22,,Bogura
+E10188,Sohel Bhuiyan,Knitting,K4,Knitting Operator,Night,M,2017-07-08,2026-09-10,Sherpur
+E10189,Nayeem Khatun,Knitting,K4,Knitting Operator,Night,M,2026-09-23,,Sirajganj
+E10191,Arif Rahman,Knitting,K1,Knitting Operator,General,M,2019-01-23,2025-01-27,Netrokona
+E10192,Habib Ahmed,Knitting,K1,Knitting Operator,General,M,2025-02-16,2025-07-18,Gaibandha
+E10193,Shohag Islam,Knitting,K1,Knitting Operator,General,M,2025-07-25,,Sirajganj
+E10196,Kamal Khan,Knitting,K2,Knitting Operator,General,M,2024-08-26,2025-01-25,Bogura
+E10197,Hasan Talukder,Knitting,K2,Knitting Operator,General,M,2025-02-22,,Dinajpur
+E10200,Alamgir Mia,Knitting,K3,Knitting Operator,General,M,2024-12-14,2026-10-05,Bogura
+E10201,Shohag Chowdhury,Knitting,K3,Knitting Operator,General,M,2026-10-13,,Tangail
+E10204,Monir Sheikh,Knitting,K4,Helper,Night,M,2024-08-18,2025-08-09,Barishal
+E10205,Rakib Islam,Knitting,K4,Knitting Operator,Night,M,2025-08-29,2026-02-24,Faridpur
+E10206,Liton Uddin,Knitting,K4,Knitting Operator,Night,M,2026-03-13,,Cumilla
+E10211,Habib Sarker,Knitting,K1,Supervisor,Night,M,2023-03-06,,Jamalpur
+E10214,Liton Uddin,Knitting,K2,Supervisor,General,M,2024-09-24,2025-03-26,Gazipur
+E10215,Kamal Prodhan,Knitting,K2,Helper,General,M,2025-04-02,,Bogura
+E10219,Moushumi Chowdhury,Knitting,K3,Knitting Operator,General,F,2022-06-19,2026-10-04,Faridpur
+E10220,Sabbir Mondal,Knitting,K3,Knitting Operator,General,M,2026-10-18,,Manikganj
+E10222,Masud Mia,Knitting,K4,Supervisor,General,M,2018-07-02,,Kurigram
+E10224,Sabbir Ahmed,Knitting,K1,Knitting Operator,Night,M,2021-12-05,,Narsingdi
+E10226,Arif Rahman,Knitting,K2,Knitting Operator,Night,M,2022-04-27,,Gaibandha
+E10227,Tanvir Sarker,Knitting,K3,Knitting Operator,General,M,2023-06-21,2026-03-22,Gazipur
+E10228,Mizan Sheikh,Knitting,K3,Knitting Operator,General,M,2026-04-13,,Bogura
+E10230,Alamgir Prodhan,Knitting,K4,Knitting Operator,General,M,2024-07-18,2026-03-16,Tangail
+E10231,Hasan Uddin,Knitting,K4,Knitting Operator,General,M,2026-04-06,,Kurigram
+E10232,Shohag Mollah,Knitting,K1,Knitting Operator,General,M,2024-09-03,,Tangail
+E10234,Habib Khatun,Knitting,K2,Knitting Operator,Night,M,2021-12-06,,Faridpur
+E10236,Rakib Mondal,Knitting,K3,Knitting Operator,Night,M,2024-08-09,2025-12-05,Cumilla
+E10237,Karim Biswas,Knitting,K3,Knitting Operator,Night,M,2025-12-09,,Bogura
+E10242,Jahid Mia,Knitting,K4,Knitting Operator,General,M,2024-10-14,,Sirajganj
+E10246,Rina Chowdhury,Knitting,K1,Knitting Operator,General,F,2024-05-28,,Sherpur
+E10247,Tanvir Begum,Knitting,K2,Helper,General,M,2024-08-01,,Dhaka
+E10249,Habib Akter,Knitting,K3,Helper,Night,M,2018-11-17,2025-04-02,Nilphamari
+E10250,Faruk Khatun,Knitting,K3,Knitting Operator,Night,M,2025-04-27,,Rangpur
+E10251,Habib Chowdhury,Knitting,K4,Knitting Operator,Night,M,2021-09-22,,Kishoreganj
+E10252,Faruk Uddin,Knitting,K1,Supervisor,General,M,2023-05-14,,Kurigram
+E10253,Nayeem Begum,Knitting,K2,Knitting Operator,General,M,2019-08-18,,Bogura
+E10255,Liton Ahmed,Knitting,K3,Knitting Operator,General,M,2023-06-05,,Kishoreganj
+E10256,Karim Akter,Knitting,K4,Supervisor,Night,M,2021-02-04,,Dhaka
+E10258,Masud Islam,Knitting,K1,Knitting Operator,Night,M,2022-03-02,,Kurigram
+E10260,Masud Hossain,Knitting,K2,Knitting Operator,General,M,2019-10-24,,Bhola
+E10263,Hasan Howlader,Knitting,K3,Knitting Operator,General,M,2023-04-03,,Jamalpur
+E10264,Faruk Prodhan,Knitting,K4,Knitting Operator,General,M,2021-02-23,2025-08-09,Sirajganj
+E10265,Hasan Begum,Knitting,K4,Supervisor,General,M,2025-08-30,,Manikganj
+E10267,Rasel Sheikh,Knitting,K1,Knitting Operator,Night,M,2023-02-10,,Gazipur
+E10268,Faruk Biswas,Knitting,K2,Knitting Operator,Night,M,2018-11-24,2025-02-11,Munshiganj
+E10269,Nayeem Begum,Knitting,K2,Helper,Night,M,2025-03-06,,Bhola
+E10272,Moushumi Mollah,Knitting,K3,Knitting Operator,General,F,2024-11-07,,Dhaka
+E10273,Mizan Hossain,Knitting,K4,Supervisor,General,M,2023-02-25,2026-07-09,Kurigram
+E10274,Arif Hossain,Knitting,K4,Knitting Operator,General,M,2026-07-20,,Sirajganj
+E10276,Jamal Mollah,Knitting,K1,Knitting Operator,General,M,2024-01-12,,Narsingdi
+E10277,Rubel Ahmed,Knitting,K2,Knitting Operator,Night,M,2020-08-31,,Mymensingh
+E10279,Rakib Bhuiyan,Knitting,K3,Knitting Operator,Night,M,2024-03-14,,Manikganj
+E10280,Tanvir Rahman,Knitting,K4,Knitting Operator,General,M,2024-01-12,2026-09-02,Mymensingh
+E10281,Rina Akter,Knitting,K4,Knitting Operator,General,F,2026-09-22,2026-11-18,Narayanganj
+E10284,Jahid Sarker,Knitting,K1,Supervisor,General,M,2023-09-29,,Jamalpur
+E10287,Sohel Akter,Knitting,K2,Knitting Operator,General,M,2024-04-14,,Narayanganj
+E10289,Rahim Chowdhury,Knitting,K3,Knitting Operator,Night,M,2020-10-26,,Gazipur
+E10291,Karim Sarker,Knitting,K4,Helper,Night,M,2020-06-18,2025-04-05,Noakhali
+E10292,Jahid Sheikh,Knitting,K4,Knitting Operator,Night,M,2025-04-11,,Nilphamari
+E10293,Rubel Sheikh,Knitting,K1,Knitting Operator,General,M,2024-02-01,2025-03-27,Bhola
+E10294,Jamal Talukder,Knitting,K1,Supervisor,General,M,2025-04-15,2026-01-22,Jamalpur
+E10295,Fatema Akter,Knitting,K1,Helper,General,F,2026-02-12,,Kishoreganj
+E10298,Babul Mia,Knitting,K2,Knitting Operator,General,M,2023-05-16,2025-03-25,Rangpur
+E10299,Rakib Islam,Knitting,K2,Knitting Operator,General,M,2025-04-05,2025-10-08,Tangail
+E10300,Arif Khatun,Knitting,K2,Knitting Operator,General,M,2025-10-19,,Kishoreganj
+E10301,Rakib Ahmed,Knitting,K3,Knitting Operator,General,M,2018-11-09,,Rangpur
+E10303,Faruk Hossain,Knitting,K4,Knitting Operator,Night,M,2021-12-14,,Tangail
+E10304,Shohag Akter,Knitting,K1,Knitting Operator,Night,M,2024-01-17,,Dhaka
+E10306,Sabbir Hossain,Knitting,K2,Knitting Operator,General,M,2019-01-24,2026-04-25,Mymensingh
+E10307,Shohag Uddin,Knitting,K2,Knitting Operator,General,M,2026-05-10,,Mymensingh
+E10308,Mizan Islam,Knitting,K3,Knitting Operator,General,M,2024-08-12,,Mymensingh
+E10309,Hasan Mondal,Knitting,K4,Knitting Operator,General,M,2022-01-15,,Rangpur
+E10311,Bithi Chowdhury,Linking,L1,Supervisor,General,F,2023-09-25,2026-07-26,Gaibandha
+E10312,Khadiza Prodhan,Linking,L1,Linking Operator,General,F,2026-08-16,,Rangpur
+E10314,Taslima Mia,Linking,L2,Linking Operator,General,F,2023-01-31,2026-04-26,Jamalpur
+E10315,Sumaiya Begum,Linking,L2,Linking Operator,General,F,2026-05-09,,Faridpur
+E10316,Asma Mollah,Linking,L3,Linking Operator,General,F,2017-06-28,,Sirajganj
+E10317,Nasrin Sarker,Linking,L4,Supervisor,General,F,2017-10-02,,Faridpur
+E10320,Khadiza Uddin,Linking,L5,Linking Operator,General,F,2024-11-02,2025-04-27,Barishal
+E10321,Fatema Uddin,Linking,L5,Linking Operator,General,F,2025-05-24,,Narayanganj
+E10324,Shathi Chowdhury,Linking,L6,Linking Operator,General,F,2020-03-22,2025-11-27,Dhaka
+E10325,Rasel Begum,Linking,L6,Linking Operator,General,M,2025-12-09,,Gazipur
+E10326,Monir Ahmed,Linking,L7,Linking Operator,General,M,2021-09-08,,Tangail
+E10328,Shirin Chowdhury,Linking,L8,Helper,General,F,2021-11-20,2026-07-10,Tangail
+E10329,Fatema Rahman,Linking,L8,Supervisor,General,F,2026-08-01,,Dhaka
+E10334,Alamgir Prodhan,Linking,L1,Linking Operator,General,M,2024-09-07,,Faridpur
+E10335,Fatema Sheikh,Linking,L2,Linking Operator,General,F,2021-03-22,,Gaibandha
+E10336,Morjina Akter,Linking,L3,Helper,General,F,2017-12-16,,Netrokona
+E10337,Rubel Khan,Linking,L4,Linking Operator,General,M,2019-03-26,2025-03-24,Gaibandha
+E10338,Popy Rahman,Linking,L4,Linking Operator,General,F,2025-04-05,,Noakhali
+E10341,Asma Mollah,Linking,L5,Linking Operator,General,F,2021-05-26,,Faridpur
+E10342,Rina Hossain,Linking,L6,Linking Operator,General,F,2024-03-27,2024-12-07,Dinajpur
+E10343,Nayeem Mia,Linking,L6,Linking Operator,General,M,2025-01-01,2025-02-18,Gazipur
+E10344,Shakil Mia,Linking,L6,Linking Operator,General,M,2025-02-28,,Rangpur
+E10348,Jahid Islam,Linking,L7,Linking Operator,General,M,2023-02-20,2026-09-02,Tangail
+E10349,Sabbir Rahman,Linking,L7,Linking Operator,General,M,2026-09-05,,Barishal
+E10352,Shapla Mia,Linking,L8,Linking Operator,General,F,2023-03-07,,Dhaka
+E10353,Shirin Akter,Linking,L1,Linking Operator,General,F,2023-12-17,2025-06-25,Rangpur
+E10354,Bithi Uddin,Linking,L1,Linking Operator,General,F,2025-07-07,,Gazipur
+E10355,Lipi Prodhan,Linking,L2,Supervisor,General,F,2021-10-04,,Mymensingh
+E10357,Sumaiya Khatun,Linking,L3,Linking Operator,General,F,2024-08-14,2025-03-28,Cumilla
+E10358,Nasrin Begum,Linking,L3,Supervisor,General,F,2025-04-20,,Gazipur
+E10359,Rehana Sarker,Linking,L4,Supervisor,General,F,2019-05-15,,Gaibandha
+E10360,Khadiza Uddin,Linking,L5,Linking Operator,General,F,2023-05-08,,Narayanganj
+E10361,Moushumi Sarker,Linking,L6,Linking Operator,General,F,2024-10-23,2026-03-18,Rangpur
+E10362,Sumaiya Prodhan,Linking,L6,Helper,General,F,2026-03-31,,Netrokona
+E10363,Shapla Sheikh,Linking,L7,Linking Operator,General,F,2024-08-30,,Gazipur
+E10364,Shapla Biswas,Linking,L8,Supervisor,General,F,2021-09-11,2026-06-14,Jamalpur
+E10365,Faruk Mollah,Linking,L8,Helper,General,M,2026-07-06,,Narayanganj
+E10368,Ayesha Khan,Linking,L1,Supervisor,General,F,2023-05-18,,Narsingdi
+E10370,Karim Mollah,Linking,L2,Linking Operator,General,M,2018-02-25,2026-02-06,Sherpur
+E10371,Nasrin Akter,Linking,L2,Linking Operator,General,F,2026-03-04,,Netrokona
+E10373,Karim Howlader,Linking,L3,Supervisor,General,M,2021-05-01,,Gaibandha
+E10374,Rahim Ahmed,Linking,L4,Linking Operator,General,M,2020-09-05,2026-03-15,Kishoreganj
+E10375,Rina Mia,Linking,L4,Linking Operator,General,F,2026-03-18,,Jamalpur
+E10378,Rina Talukder,Linking,L5,Linking Operator,General,F,2021-04-26,,Sherpur
+E10382,Sumaiya Howlader,Linking,L6,Linking Operator,General,F,2024-10-24,,Kurigram
+E10383,Nasrin Begum,Linking,L7,Helper,General,F,2018-01-04,,Cumilla
+E10386,Nasrin Sarker,Linking,L8,Linking Operator,General,F,2018-09-22,,Bhola
+E10390,Halima Prodhan,Linking,L1,Linking Operator,General,F,2023-09-20,2026-02-06,Barishal
+E10391,Bithi Islam,Linking,L1,Linking Operator,General,F,2026-02-18,,Nilphamari
+E10392,Faruk Prodhan,Linking,L2,Linking Operator,General,M,2024-04-30,2025-09-14,Sirajganj
+E10393,Morjina Uddin,Linking,L2,Linking Operator,General,F,2025-09-23,,Barishal
+E10394,Ayesha Sarker,Linking,L3,Linking Operator,General,F,2024-04-21,,Tangail
+E10396,Halima Uddin,Linking,L4,Linking Operator,General,F,2020-03-26,2025-01-26,Kurigram
+E10397,Rokeya Islam,Linking,L4,Helper,General,F,2025-02-04,,Barishal
+E10398,Kamal Khan,Linking,L5,Linking Operator,General,M,2023-06-10,,Netrokona
+E10399,Arif Sarker,Linking,L6,Linking Operator,General,M,2024-08-31,,Narayanganj
+E10402,Sumaiya Ahmed,Linking,L7,Linking Operator,General,F,2024-10-31,,Sherpur
+E10405,Halima Prodhan,Linking,L8,Helper,General,F,2022-11-23,2024-12-07,Dhaka
+E10406,Rina Khan,Linking,L8,Supervisor,General,F,2024-12-23,2025-08-04,Bogura
+E10407,Rupa Prodhan,Linking,L8,Linking Operator,General,F,2025-08-31,,Gazipur
+E10408,Taslima Mia,Linking,L1,Helper,General,F,2020-03-13,2024-12-19,Faridpur
+E10409,Shathi Akter,Linking,L1,Linking Operator,General,F,2024-12-29,,Kurigram
+E10411,Bithi Talukder,Linking,L2,Linking Operator,General,F,2021-01-23,2025-09-20,Jamalpur
+E10412,Halima Bhuiyan,Linking,L2,Linking Operator,General,F,2025-10-07,,Kurigram
+E10415,Fatema Akter,Linking,L3,Linking Operator,General,F,2024-12-01,,Rangpur
+E10418,Moushumi Biswas,Linking,L4,Linking Operator,General,F,2021-04-12,,Mymensingh
+E10420,Lipi Howlader,Linking,L5,Linking Operator,General,F,2022-10-18,2025-03-14,Tangail
+E10421,Arif Bhuiyan,Linking,L5,Linking Operator,General,M,2025-03-27,,Nilphamari
+E10422,Rokeya Mia,Linking,L6,Linking Operator,General,F,2024-10-22,2026-05-16,Gazipur
+E10423,Mukta Howlader,Linking,L6,Helper,General,F,2026-05-30,,Tangail
+E10428,Shapla Mia,Linking,L7,Linking Operator,General,F,2022-12-15,2025-08-28,Jamalpur
+E10429,Taslima Bhuiyan,Linking,L7,Linking Operator,General,F,2025-09-26,,Gaibandha
+E10431,Rina Akter,Linking,L8,Helper,General,F,2017-11-23,2026-04-12,Dhaka
+E10432,Lipi Mollah,Linking,L8,Linking Operator,General,F,2026-04-19,,Narsingdi
+E10436,Kamal Mollah,Linking,L1,Linking Operator,General,M,2022-12-04,2025-12-16,Mymensingh
+E10437,Kamal Sheikh,Linking,L1,Supervisor,General,M,2025-12-19,2026-09-26,Mymensingh
+E10438,Jesmin Rahman,Linking,L1,Linking Operator,General,F,2026-10-24,,Kurigram
+E10439,Kamal Talukder,Linking,L2,Linking Operator,General,M,2022-11-06,2025-02-04,Gaibandha
+E10440,Sohel Mondal,Linking,L2,Linking Operator,General,M,2025-02-26,2025-10-23,Gazipur
+E10441,Rokeya Begum,Linking,L2,Linking Operator,General,F,2025-11-11,,Bogura
+E10443,Khadiza Sheikh,Linking,L3,Helper,General,F,2023-11-05,,Gazipur
+E10444,Jesmin Khatun,Linking,L4,Linking Operator,General,F,2018-09-18,2025-02-15,Barishal
+E10445,Bithi Islam,Linking,L4,Linking Operator,General,F,2025-03-03,,Mymensingh
+E10446,Rehana Sarker,Linking,L5,Helper,General,F,2021-05-27,2026-08-24,Gazipur
+E10447,Shakil Uddin,Linking,L5,Linking Operator,General,M,2026-09-06,,Mymensingh
+E10449,Rehana Islam,Linking,L6,Supervisor,General,F,2022-07-02,,Tangail
+E10451,Rupa Sarker,Linking,L7,Linking Operator,General,F,2023-10-22,,Mymensingh
+E10455,Moushumi Mollah,Linking,L8,Linking Operator,General,F,2021-08-23,2026-06-25,Narsingdi
+E10456,Bithi Hossain,Linking,L8,Helper,General,F,2026-07-06,,Noakhali
+E10457,Rokeya Hossain,Linking,L1,Linking Operator,General,F,2023-11-02,,Cumilla
+E10459,Sohel Sheikh,Linking,L2,Linking Operator,General,M,2021-05-17,,Tangail
+E10461,Asma Sarker,Linking,L3,Linking Operator,General,F,2022-03-23,,Gazipur
+E10464,Karim Begum,Linking,L4,Linking Operator,General,M,2024-08-28,,Sirajganj
+E10466,Halima Khatun,Linking,L5,Linking Operator,General,F,2023-01-08,,Gazipur
+E10468,Rasel Sarker,Linking,L6,Linking Operator,General,M,2024-08-29,,Dhaka
+E10469,Rupa Prodhan,Linking,L7,Linking Operator,General,F,2023-11-06,,Kishoreganj
+E10471,Shapla Akter,Linking,L8,Linking Operator,General,F,2023-05-12,,Sherpur
+E10472,Lipi Biswas,Linking,L1,Linking Operator,General,F,2020-06-15,,Kurigram
+E10474,Sumaiya Sheikh,Linking,L2,Supervisor,General,F,2021-01-15,,Jamalpur
+E10475,Shirin Ahmed,Linking,L3,Linking Operator,General,F,2024-10-04,,Gaibandha
+E10477,Nasrin Mia,Linking,L4,Linking Operator,General,F,2022-12-21,2026-01-19,Mymensingh
+E10478,Popy Prodhan,Linking,L4,Linking Operator,General,F,2026-02-16,,Gazipur
+E10483,Popy Mia,Linking,L5,Supervisor,General,F,2024-12-15,,Mymensingh
+E10485,Shathi Mia,Linking,L6,Linking Operator,General,F,2018-07-31,2025-02-26,Kishoreganj
+E10486,Nayeem Sarker,Linking,L6,Supervisor,General,M,2025-03-07,2025-08-29,Cumilla
+E10487,Sumaiya Chowdhury,Linking,L6,Linking Operator,General,F,2025-09-13,2026-06-13,Dhaka
+E10488,Sumaiya Prodhan,Linking,L6,Linking Operator,General,F,2026-06-17,,Mymensingh
+E10492,Sumaiya Hossain,Linking,L7,Helper,General,F,2024-11-14,,Bogura
+E10496,Sumaiya Sheikh,Linking,L8,Linking Operator,General,F,2022-02-27,2026-05-17,Kurigram
+E10497,Ayesha Khan,Linking,L8,Helper,General,F,2026-06-07,,Narayanganj
+E10499,Shohag Bhuiyan,Linking,L1,Linking Operator,General,M,2023-10-05,,Cumilla
+E10500,Fatema Howlader,Linking,L2,Linking Operator,General,F,2020-09-17,,Nilphamari
+E10502,Rokeya Uddin,Linking,L3,Supervisor,General,F,2019-01-09,,Kishoreganj
+E10504,Shirin Prodhan,Linking,L4,Linking Operator,General,F,2020-07-26,,Jamalpur
+E10506,Jahid Sheikh,Linking,L5,Linking Operator,General,M,2019-12-12,2025-04-20,Gazipur
+E10507,Lipi Sheikh,Linking,L5,Linking Operator,General,F,2025-04-27,2025-12-16,Mymensingh
+E10508,Moushumi Akter,Linking,L5,Linking Operator,General,F,2026-01-08,,Dinajpur
+E10511,Asma Begum,Linking,L6,Linking Operator,General,F,2023-05-02,,Mymensingh
+E10513,Asma Rahman,Linking,L7,Supervisor,General,F,2024-09-11,,Gaibandha
+E10514,Halima Ahmed,Linking,L8,Linking Operator,General,F,2024-03-20,,Narsingdi
+E10515,Rokeya Uddin,Linking,L1,Linking Operator,General,F,2019-12-17,,Bogura
+E10516,Popy Bhuiyan,Linking,L2,Linking Operator,General,F,2023-01-10,,Dhaka
+E10518,Rasel Khan,Linking,L3,Supervisor,General,M,2022-08-27,,Rangpur
+E10522,Shapla Mollah,Linking,L4,Linking Operator,General,F,2024-06-29,,Manikganj
+E10523,Sumaiya Islam,Linking,L5,Linking Operator,General,F,2023-10-10,2026-01-07,Sirajganj
+E10524,Taslima Ahmed,Linking,L5,Linking Operator,General,F,2026-02-02,,Kishoreganj
+E10525,Fatema Khan,Linking,L6,Helper,General,F,2017-07-06,2025-09-18,Noakhali
+E10526,Tanvir Khan,Linking,L6,Linking Operator,General,M,2025-09-25,,Dinajpur
+E10527,Rupa Mia,Linking,L7,Linking Operator,General,F,2023-09-30,,Mymensingh
+E10528,Rina Uddin,Linking,L8,Supervisor,General,F,2018-12-11,,Bogura
+E10529,Ayesha Rahman,Linking,L1,Helper,General,F,2016-12-25,2025-09-07,Bogura
+E10530,Shirin Khan,Linking,L1,Helper,General,F,2025-09-22,,Tangail
+E10533,Lipi Talukder,Linking,L2,Linking Operator,General,F,2024-11-24,,Noakhali
+E10536,Fatema Rahman,Linking,L3,Linking Operator,General,F,2024-01-21,2026-04-19,Netrokona
+E10537,Popy Talukder,Linking,L3,Linking Operator,General,F,2026-05-13,,Jamalpur
+E10539,Taslima Mollah,Linking,L4,Linking Operator,General,F,2018-10-24,,Narsingdi
+E10546,Rupa Begum,Linking,L5,Linking Operator,General,F,2024-04-17,2025-02-08,Jamalpur
+E10547,Asma Bhuiyan,Linking,L5,Helper,General,F,2025-02-15,,Nilphamari
+E10549,Sabbir Khan,Linking,L6,Linking Operator,General,M,2019-10-31,,Mymensingh
+E10552,Halima Khan,Linking,L7,Linking Operator,General,F,2022-09-16,,Mymensingh
+E10554,Taslima Mia,Linking,L8,Linking Operator,General,F,2022-02-17,,Mymensingh
+E10556,Arif Sarker,Linking,L1,Supervisor,General,M,2023-03-08,,Gazipur
+E10557,Tanvir Mia,Linking,L2,Linking Operator,General,M,2018-06-09,2026-07-09,Kishoreganj
+E10558,Sohel Bhuiyan,Linking,L2,Linking Operator,General,M,2026-07-18,,Manikganj
+E10559,Halima Hossain,Linking,L3,Linking Operator,General,F,2022-04-14,,Dinajpur
+E10561,Shathi Chowdhury,Linking,L4,Linking Operator,General,F,2022-05-03,2025-01-23,Gazipur
+E10562,Moushumi Begum,Linking,L4,Linking Operator,General,F,2025-02-10,,Mymensingh
+E10566,Sumaiya Talukder,Linking,L5,Linking Operator,General,F,2023-09-24,,Cumilla
+E10568,Ayesha Khatun,Linking,L6,Linking Operator,General,F,2022-04-29,,Gaibandha
+E10570,Rina Rahman,Linking,L7,Linking Operator,General,F,2022-06-28,2025-12-20,Narsingdi
+E10571,Nasrin Hossain,Linking,L7,Helper,General,F,2025-12-27,2026-06-19,Dhaka
+E10572,Sumaiya Rahman,Linking,L7,Supervisor,General,F,2026-07-17,,Dhaka
+E10573,Habib Rahman,Linking,L8,Helper,General,M,2020-04-09,2026-07-05,Kishoreganj
+E10574,Sabbir Khan,Linking,L8,Linking Operator,General,M,2026-07-27,,Narsingdi
+E10575,Kamal Mollah,Linking,L1,Linking Operator,General,M,2021-06-15,,Bogura
+E10576,Popy Biswas,Linking,L2,Linking Operator,General,F,2017-11-12,2026-11-16,Jamalpur
+E10579,Kamal Mondal,Linking,L3,Linking Operator,General,M,2023-06-14,,Kishoreganj
+E10580,Rehana Uddin,Linking,L4,Linking Operator,General,F,2024-04-23,2025-07-21,Narsingdi
+E10581,Sumaiya Howlader,Linking,L4,Linking Operator,General,F,2025-07-25,,Gazipur
+E10583,Rasel Khatun,Linking,L5,Supervisor,General,M,2024-06-29,2025-03-24,Gazipur
+E10584,Popy Sarker,Linking,L5,Linking Operator,General,F,2025-03-30,2025-09-23,Narayanganj
+E10585,Fatema Khatun,Linking,L5,Helper,General,F,2025-10-01,,Gazipur
+E10587,Lipi Islam,Linking,L6,Linking Operator,General,F,2024-08-10,2025-02-07,Tangail
+E10588,Habib Biswas,Linking,L6,Helper,General,M,2025-02-11,2025-08-07,Munshiganj
+E10589,Mukta Begum,Linking,L6,Linking Operator,General,F,2025-08-18,,Gaibandha
+E10591,Shathi Sheikh,Linking,L7,Linking Operator,General,F,2021-08-14,,Rangpur
+E10593,Moushumi Prodhan,Linking,L8,Supervisor,General,F,2023-04-30,,Kurigram
+E10594,Arif Mollah,Linking,L1,Linking Operator,General,M,2021-01-18,,Gazipur
+E10596,Tanvir Sarker,Linking,L2,Linking Operator,General,M,2023-10-15,,Jamalpur
+E10597,Sohel Talukder,Linking,L3,Linking Operator,General,M,2019-03-02,,Sirajganj
+E10599,Lipi Rahman,Linking,L4,Helper,General,F,2021-04-18,2026-02-08,Narayanganj
+E10600,Ayesha Biswas,Linking,L4,Linking Operator,General,F,2026-03-03,,Kurigram
+E10603,Nasrin Hossain,Linking,L5,Helper,General,F,2023-11-29,,Rangpur
+E10604,Jesmin Chowdhury,Linking,L6,Linking Operator,General,F,2019-12-04,,Mymensingh
+E10606,Shapla Uddin,Linking,L7,Helper,General,F,2019-10-24,,Mymensingh
+E10608,Jesmin Chowdhury,Linking,L8,Helper,General,F,2024-07-15,,Sherpur
+E10610,Ayesha Mia,Linking,L1,Linking Operator,General,F,2024-02-20,2025-02-15,Dhaka
+E10611,Asma Mia,Linking,L1,Linking Operator,General,F,2025-02-24,,Tangail
+E10613,Jesmin Uddin,Linking,L2,Linking Operator,General,F,2021-11-12,2025-09-13,Dhaka
+E10614,Ayesha Ahmed,Linking,L2,Linking Operator,General,F,2025-10-12,,Mymensingh
+E10615,Asma Talukder,Linking,L3,Linking Operator,General,F,2019-03-11,,Nilphamari
+E10616,Nasrin Talukder,Linking,L4,Linking Operator,General,F,2018-09-24,,Gazipur
+E10617,Shirin Howlader,Linking,L5,Linking Operator,General,F,2023-07-16,,Mymensingh
+E10621,Moushumi Sarker,Linking,L6,Linking Operator,General,F,2019-04-17,2026-01-17,Dhaka
+E10622,Rokeya Hossain,Linking,L6,Linking Operator,General,F,2026-01-24,,Narayanganj
+E10623,Bithi Bhuiyan,Linking,L7,Linking Operator,General,F,2020-06-10,,Gazipur
+E10624,Asma Khan,Linking,L8,Linking Operator,General,F,2023-07-01,,Sirajganj
+E10626,Asma Akter,Linking,L1,Linking Operator,General,F,2021-08-23,2025-03-06,Gazipur
+E10627,Lipi Mondal,Linking,L1,Helper,General,F,2025-03-31,,Mymensingh
+E10628,Asma Sheikh,Linking,L2,Linking Operator,General,F,2020-10-22,,Dinajpur
+E10630,Halima Akter,Linking,L3,Supervisor,General,F,2021-08-27,2026-04-02,Gazipur
+E10631,Rupa Islam,Linking,L3,Supervisor,General,F,2026-04-06,,Gazipur
+E10634,Bithi Chowdhury,Linking,L4,Linking Operator,General,F,2020-06-19,2025-08-13,Mymensingh
+E10635,Halima Akter,Linking,L4,Linking Operator,General,F,2025-09-06,,Sherpur
+E10640,Morjina Mollah,Linking,L5,Supervisor,General,F,2024-02-18,2026-10-11,Gazipur
+E10641,Mukta Talukder,Linking,L5,Linking Operator,General,F,2026-11-01,,Tangail
+E10642,Bithi Mollah,Linking,L6,Linking Operator,General,F,2018-12-22,,Gazipur
+E10644,Shathi Mondal,Linking,L7,Linking Operator,General,F,2024-03-13,2025-07-26,Dhaka
+E10645,Asma Ahmed,Linking,L7,Linking Operator,General,F,2025-08-22,,Bhola
+E10646,Halima Mondal,Linking,L8,Linking Operator,General,F,2022-06-15,,Kishoreganj
+E10651,Mukta Hossain,Linking,L1,Linking Operator,General,F,2023-08-03,,Jamalpur
+E10652,Shathi Islam,Linking,L2,Linking Operator,General,F,2023-05-19,,Sirajganj
+E10653,Rina Ahmed,Linking,L3,Helper,General,F,2021-11-28,,Dhaka
+E10658,Alamgir Begum,Linking,L4,Linking Operator,General,M,2024-05-02,,Kishoreganj
+E10659,Mukta Khan,Linking,L5,Linking Operator,General,F,2023-12-22,,Munshiganj
+E10660,Rupa Khatun,Linking,L6,Linking Operator,General,F,2021-09-11,2026-04-03,Kishoreganj
+E10661,Shohag Bhuiyan,Linking,L6,Linking Operator,General,M,2026-04-29,,Kishoreganj
+E10663,Asma Mia,Linking,L7,Linking Operator,General,F,2023-10-29,2026-04-29,Rangpur
+E10664,Sabbir Ahmed,Linking,L7,Linking Operator,General,M,2026-05-23,2026-09-14,Tangail
+E10665,Taslima Mia,Linking,L7,Linking Operator,General,F,2026-10-10,,Dinajpur
+E10669,Shathi Uddin,Linking,L8,Linking Operator,General,F,2022-07-05,2026-05-03,Nilphamari
+E10670,Taslima Talukder,Linking,L8,Linking Operator,General,F,2026-05-18,,Mymensingh
+E10673,Lipi Hossain,Linking,L1,Supervisor,General,F,2023-10-25,,Narsingdi
+E10675,Khadiza Mollah,Linking,L2,Linking Operator,General,F,2022-12-31,,Barishal
+E10676,Khadiza Mondal,Linking,L3,Linking Operator,General,F,2022-12-29,,Tangail
+E10677,Rina Uddin,Linking,L4,Linking Operator,General,F,2023-06-02,,Mymensingh
+E10679,Lipi Rahman,Linking,L5,Linking Operator,General,F,2021-08-25,,Kishoreganj
+E10684,Morjina Sheikh,Linking,L6,Linking Operator,General,F,2021-11-21,,Gazipur
+E10687,Asma Rahman,Linking,L7,Supervisor,General,F,2023-02-13,2025-12-15,Dhaka
+E10688,Taslima Khatun,Linking,L7,Linking Operator,General,F,2026-01-10,2026-07-01,Gazipur
+E10689,Shohag Prodhan,Linking,L7,Linking Operator,General,M,2026-07-25,,Jamalpur
+E10691,Halima Islam,Linking,L8,Linking Operator,General,F,2018-07-21,,Dinajpur
+E10693,Fatema Hossain,Linking,L1,Linking Operator,General,F,2024-03-05,2026-10-24,Rangpur
+E10694,Rupa Begum,Linking,L1,Linking Operator,General,F,2026-11-07,,Narayanganj
+E10699,Ayesha Khan,Linking,L2,Linking Operator,General,F,2021-04-16,,Jamalpur
+E10701,Jesmin Mollah,Linking,L3,Supervisor,General,F,2022-10-31,,Kurigram
+E10706,Rehana Hossain,Linking,L4,Linking Operator,General,F,2019-08-28,2025-08-17,Dinajpur
+E10707,Fatema Bhuiyan,Linking,L4,Linking Operator,General,F,2025-09-04,,Sherpur
+E10708,Shapla Khan,Linking,L5,Linking Operator,General,F,2019-01-25,,Cumilla
+E10709,Fatema Chowdhury,Linking,L6,Linking Operator,General,F,2019-08-16,2026-01-16,Gaibandha
+E10710,Rokeya Biswas,Linking,L6,Helper,General,F,2026-02-02,,Sherpur
+E10711,Tanvir Howlader,Linking,L7,Linking Operator,General,M,2018-03-07,,Jamalpur
+E10714,Bithi Prodhan,Linking,L8,Linking Operator,General,F,2019-08-27,,Gazipur
+E10716,Shakil Sheikh,Linking,L1,Linking Operator,General,M,2024-09-20,,Munshiganj
+E10718,Asma Islam,Linking,L2,Linking Operator,General,F,2020-09-26,2025-04-02,Narayanganj
+E10719,Shapla Biswas,Linking,L2,Linking Operator,General,F,2025-04-30,,Gaibandha
+E10721,Shirin Islam,Linking,L3,Linking Operator,General,F,2019-05-15,2025-08-18,Kishoreganj
+E10722,Taslima Mondal,Linking,L3,Linking Operator,General,F,2025-09-07,,Gazipur
+E10724,Asma Bhuiyan,Linking,L4,Linking Operator,General,F,2022-06-01,2026-01-30,Narayanganj
+E10725,Lipi Khan,Linking,L4,Linking Operator,General,F,2026-02-12,,Tangail
+E10727,Shathi Howlader,Linking,L5,Supervisor,General,F,2020-10-20,,Dhaka
+E10729,Taslima Mondal,Linking,L6,Linking Operator,General,F,2024-01-02,2026-01-14,Munshiganj
+E10730,Halima Mondal,Linking,L6,Linking Operator,General,F,2026-01-28,2026-09-23,Tangail
+E10731,Moushumi Islam,Linking,L6,Linking Operator,General,F,2026-09-30,,Dhaka
+E10733,Rokeya Chowdhury,Linking,L7,Linking Operator,General,F,2024-05-21,2025-10-06,Mymensingh
+E10734,Shathi Islam,Linking,L7,Linking Operator,General,F,2025-10-30,,Gazipur
+E10736,Rokeya Rahman,Linking,L8,Linking Operator,General,F,2017-03-30,,Narayanganj
+E10738,Jesmin Hossain,Linking,L1,Supervisor,General,F,2020-09-23,,Tangail
+E10741,Asma Mollah,Linking,L2,Linking Operator,General,F,2024-03-27,,Narsingdi
+E10744,Lipi Rahman,Linking,L3,Helper,General,F,2024-06-04,,Rangpur
+E10745,Popy Hossain,Linking,L4,Linking Operator,General,F,2024-06-03,,Kishoreganj
+E10750,Nasrin Bhuiyan,Linking,L5,Linking Operator,General,F,2023-10-28,,Sirajganj
+E10754,Popy Howlader,Linking,L6,Linking Operator,General,F,2022-11-09,2025-08-01,Netrokona
+E10755,Rina Hossain,Linking,L6,Linking Operator,General,F,2025-08-19,,Narayanganj
+E10757,Jahid Howlader,Linking,L7,Linking Operator,General,M,2020-03-10,,Jamalpur
+E10758,Tanvir Khatun,Linking,L8,Helper,General,M,2018-03-26,,Tangail
+E10759,Moushumi Ahmed,Linking,L1,Linking Operator,General,F,2019-09-11,,Mymensingh
+E10761,Rehana Khatun,Linking,L2,Linking Operator,General,F,2021-12-14,,Sirajganj
+E10763,Lipi Uddin,Linking,L3,Linking Operator,General,F,2024-09-07,2025-05-13,Sirajganj
+E10764,Rina Sheikh,Linking,L3,Linking Operator,General,F,2025-05-24,,Gazipur
+E10765,Jamal Bhuiyan,Linking,L4,Linking Operator,General,M,2019-07-03,,Netrokona
+E10767,Morjina Khatun,Linking,L5,Linking Operator,General,F,2023-06-23,,Bhola
+E10770,Shathi Akter,Linking,L6,Linking Operator,General,F,2023-05-05,,Sherpur
+E10772,Khadiza Rahman,Linking,L7,Linking Operator,General,F,2023-10-15,,Kurigram
+E10775,Lipi Mondal,Linking,L8,Supervisor,General,F,2024-07-10,2024-12-16,Barishal
+E10776,Kamal Khan,Linking,L8,Helper,General,M,2024-12-27,,Jamalpur
+E10777,Bithi Hossain,Linking,L1,Supervisor,General,F,2017-01-16,2026-05-12,Mymensingh
+E10778,Khadiza Prodhan,Linking,L1,Linking Operator,General,F,2026-06-10,2026-09-15,Netrokona
+E10779,Taslima Uddin,Linking,L1,Linking Operator,General,F,2026-10-11,,Dinajpur
+E10782,Fatema Khatun,Linking,L2,Linking Operator,General,F,2021-01-03,,Dhaka
+E10783,Morjina Howlader,Linking,L3,Linking Operator,General,F,2024-03-27,2025-01-19,Sirajganj
+E10784,Rina Prodhan,Linking,L3,Linking Operator,General,F,2025-01-31,,Jamalpur
+E10787,Lipi Khatun,Linking,L4,Linking Operator,General,F,2022-09-28,,Narsingdi
+E10790,Faruk Bhuiyan,Linking,L5,Linking Operator,General,M,2021-06-21,,Mymensingh
+E10791,Masud Akter,Linking,L6,Linking Operator,General,M,2023-09-16,,Mymensingh
+E10793,Rehana Rahman,Linking,L7,Linking Operator,General,F,2024-07-19,,Rangpur
+E10794,Arif Ahmed,Linking,L8,Linking Operator,General,M,2021-05-20,,Mymensingh
+E10796,Jesmin Uddin,Linking,L1,Linking Operator,General,F,2020-06-22,,Mymensingh
+E10801,Shathi Biswas,Linking,L2,Linking Operator,General,F,2022-05-10,,Mymensingh
+E10805,Asma Uddin,Linking,L3,Linking Operator,General,F,2021-12-25,2025-10-01,Gazipur
+E10806,Tanvir Chowdhury,Linking,L3,Linking Operator,General,M,2025-10-21,2026-02-05,Tangail
+E10807,Mukta Uddin,Linking,L3,Linking Operator,General,F,2026-02-13,,Jamalpur
+E10811,Rupa Hossain,Linking,L4,Linking Operator,General,F,2020-12-24,2026-11-09,Gazipur
+E10812,Shirin Islam,Linking,L4,Linking Operator,General,F,2026-11-27,,Narayanganj
+E10814,Halima Chowdhury,Linking,L5,Linking Operator,General,F,2019-07-07,,Bogura
+E10815,Masud Mollah,Linking,L6,Linking Operator,General,M,2022-02-19,,Mymensingh
+E10816,Bithi Mia,Linking,L7,Linking Operator,General,F,2020-01-17,,Netrokona
+E10818,Shapla Hossain,Linking,L8,Linking Operator,General,F,2023-05-28,2025-08-19,Jamalpur
+E10819,Mukta Rahman,Linking,L8,Linking Operator,General,F,2025-08-31,2026-02-05,Cumilla
+E10820,Shapla Talukder,Linking,L8,Linking Operator,General,F,2026-02-12,,Narayanganj
+E10821,Sumaiya Khatun,Mending,M1,Mending Operator,General,F,2024-09-17,2025-08-03,Gaibandha
+E10822,Jahid Prodhan,Mending,M1,Mending Operator,General,M,2025-09-01,,Gaibandha
+E10823,Sohel Sheikh,Mending,M2,Mending Operator,General,M,2019-03-04,,Sherpur
+E10824,Lipi Akter,Mending,M3,Mending Operator,General,F,2018-07-31,,Rangpur
+E10825,Fatema Mia,Mending,M1,Mending Operator,General,F,2021-02-02,,Dhaka
+E10827,Shapla Bhuiyan,Mending,M2,Mending Operator,General,F,2024-08-21,,Tangail
+E10830,Fatema Talukder,Mending,M3,Mending Operator,General,F,2024-10-07,2025-06-22,Rangpur
+E10831,Ayesha Uddin,Mending,M3,Mending Operator,General,F,2025-06-29,2026-04-28,Rangpur
+E10832,Shirin Mondal,Mending,M3,Mending Operator,General,F,2026-05-23,,Jamalpur
+E10834,Rina Chowdhury,Mending,M1,Mending Operator,General,F,2020-09-15,,Barishal
+E10839,Rina Rahman,Mending,M2,Mending Operator,General,F,2023-08-24,,Dhaka
+E10841,Shapla Bhuiyan,Mending,M3,Helper,General,F,2021-08-16,,Gazipur
+E10843,Mukta Bhuiyan,Mending,M1,Helper,General,F,2021-12-06,2025-10-22,Bhola
+E10844,Shathi Prodhan,Mending,M1,Mending Operator,General,F,2025-11-02,,Cumilla
+E10845,Shapla Uddin,Mending,M2,Mending Operator,General,F,2017-08-25,,Bogura
+E10847,Rina Ahmed,Mending,M3,Mending Operator,General,F,2024-05-28,2025-03-08,Narayanganj
+E10848,Fatema Islam,Mending,M3,Mending Operator,General,F,2025-03-27,2025-07-22,Nilphamari
+E10849,Masud Sarker,Mending,M3,Mending Operator,General,M,2025-08-18,,Jamalpur
+E10851,Popy Begum,Mending,M1,Helper,General,F,2023-01-13,,Sirajganj
+E10852,Asma Prodhan,Mending,M2,Helper,General,F,2022-12-05,2025-11-21,Gaibandha
+E10853,Shathi Howlader,Mending,M2,Mending Operator,General,F,2025-12-16,,Kurigram
+E10855,Bithi Biswas,Mending,M3,Mending Operator,General,F,2019-02-02,,Gazipur
+E10858,Popy Khan,Mending,M1,Mending Operator,General,F,2021-02-06,2024-12-06,Jamalpur
+E10859,Shapla Mollah,Mending,M1,Mending Operator,General,F,2024-12-17,,Tangail
+E10860,Morjina Ahmed,Mending,M2,Mending Operator,General,F,2023-04-15,,Barishal
+E10861,Popy Khatun,Mending,M3,Mending Operator,General,F,2017-05-22,,Mymensingh
+E10863,Taslima Uddin,Mending,M1,Helper,General,F,2023-03-22,,Gaibandha
+E10865,Lipi Howlader,Mending,M2,Mending Operator,General,F,2023-07-19,,Mymensingh
+E10867,Khadiza Mollah,Mending,M3,Mending Operator,General,F,2024-01-28,,Dhaka
+E10871,Shapla Khan,Mending,M1,Helper,General,F,2023-01-28,,Dhaka
+E10874,Lipi Uddin,Mending,M2,Mending Operator,General,F,2024-12-06,,Rangpur
+E10877,Mukta Khan,Mending,M3,Mending Operator,General,F,2024-10-18,,Narayanganj
+E10879,Taslima Uddin,Mending,M1,Mending Operator,General,F,2021-02-14,2026-02-26,Dinajpur
+E10880,Sumaiya Rahman,Mending,M1,Mending Operator,General,F,2026-03-10,,Jamalpur
+E10881,Mukta Bhuiyan,Mending,M2,Mending Operator,General,F,2019-11-26,,Gazipur
+E10882,Babul Sheikh,Mending,M3,Helper,General,M,2021-01-12,,Bogura
+E10891,Jesmin Rahman,Mending,M1,Mending Operator,General,F,2024-04-08,2025-03-18,Dhaka
+E10892,Mukta Khan,Mending,M1,Helper,General,F,2025-03-21,,Narayanganj
+E10893,Ayesha Sarker,Mending,M2,Mending Operator,General,F,2017-07-10,,Gazipur
+E10896,Popy Biswas,Mending,M3,Mending Operator,General,F,2022-05-13,,Nilphamari
+E10898,Jesmin Mollah,Mending,M1,Mending Operator,General,F,2024-06-04,2026-09-26,Sirajganj
+E10899,Rupa Uddin,Mending,M1,Helper,General,F,2026-10-21,,Rangpur
+E10903,Sumaiya Biswas,Mending,M2,Helper,General,F,2020-08-26,,Cumilla
+E10907,Rehana Chowdhury,Mending,M3,Mending Operator,General,F,2021-07-01,,Rangpur
+E10909,Lipi Uddin,Mending,M1,Mending Operator,General,F,2017-01-27,,Gaibandha
+E10910,Khadiza Mia,Mending,M2,Mending Operator,General,F,2022-01-04,,Kurigram
+E10911,Rina Mondal,Mending,M3,Mending Operator,General,F,2023-04-15,2026-03-09,Sirajganj
+E10912,Nasrin Mia,Mending,M3,Mending Operator,General,F,2026-03-17,2026-05-30,Bogura
+E10913,Shathi Mollah,Mending,M3,Mending Operator,General,F,2026-06-18,,Narsingdi
+E10915,Sumaiya Uddin,Mending,M1,Mending Operator,General,F,2024-03-22,,Netrokona
+E10918,Khadiza Biswas,Mending,M2,Mending Operator,General,F,2023-12-04,2025-04-26,Sherpur
+E10919,Mukta Mia,Mending,M2,Mending Operator,General,F,2025-05-21,2026-08-18,Bogura
+E10920,Jesmin Islam,Mending,M2,Mending Operator,General,F,2026-08-22,,Sirajganj
+E10921,Moushumi Bhuiyan,Mending,M3,Mending Operator,General,F,2023-05-27,,Gazipur
+E10926,Moushumi Sheikh,Mending,M1,Mending Operator,General,F,2024-05-27,,Barishal
+E10929,Popy Akter,Mending,M2,Mending Operator,General,F,2022-03-04,2024-12-03,Narayanganj
+E10930,Rina Bhuiyan,Mending,M2,Mending Operator,General,F,2024-12-25,,Netrokona
+E10931,Mukta Howlader,Mending,M3,Mending Operator,General,F,2019-04-03,,Gazipur
+E10933,Khadiza Rahman,Mending,M1,Mending Operator,General,F,2021-09-25,,Jamalpur
+E10936,Bithi Mia,Mending,M2,Mending Operator,General,F,2024-03-20,2025-12-12,Kishoreganj
+E10937,Lipi Ahmed,Mending,M2,Mending Operator,General,F,2026-01-09,,Barishal
+E10941,Shathi Mollah,Mending,M3,Mending Operator,General,F,2024-11-02,,Mymensingh
+E10946,Popy Rahman,Mending,M1,Mending Operator,General,F,2020-11-22,,Dhaka
+E10948,Jamal Khan,Mending,M2,Mending Operator,General,M,2023-07-29,,Sirajganj
+E10949,Lipi Biswas,Mending,M3,Helper,General,F,2022-12-02,2026-02-24,Narayanganj
+E10950,Popy Begum,Mending,M3,Mending Operator,General,F,2026-03-05,,Kishoreganj
+E10951,Taslima Sarker,Mending,M1,Helper,General,F,2021-05-16,,Gaibandha
+E10952,Sumaiya Mondal,Mending,M2,Mending Operator,General,F,2023-01-28,,Mymensingh
+E10954,Asma Begum,Mending,M3,Mending Operator,General,F,2021-04-19,,Barishal
+E10958,Moushumi Sheikh,Mending,M1,Mending Operator,General,F,2024-08-08,2025-04-26,Rangpur
+E10959,Asma Akter,Mending,M1,Mending Operator,General,F,2025-05-19,,Nilphamari
+E10963,Nasrin Hossain,Mending,M2,Mending Operator,General,F,2024-10-02,,Bhola
+E10964,Jesmin Akter,Mending,M3,Helper,General,F,2019-03-03,,Mymensingh
+E10966,Kamal Khatun,Mending,M1,Mending Operator,General,M,2023-04-17,,Cumilla
+E10967,Fatema Prodhan,Mending,M2,Mending Operator,General,F,2020-02-11,,Gaibandha
+E10968,Jesmin Hossain,Mending,M3,Mending Operator,General,F,2024-08-11,,Dinajpur
+E10970,Rehana Khan,Mending,M1,Helper,General,F,2023-03-26,2025-08-03,Gaibandha
+E10971,Fatema Ahmed,Mending,M1,Helper,General,F,2025-08-16,,Gazipur
+E10976,Habib Howlader,Mending,M2,Mending Operator,General,M,2023-10-13,,Gaibandha
+E10977,Liton Chowdhury,Mending,M3,Helper,General,M,2024-05-19,,Bogura
+E10979,Shirin Ahmed,Mending,M1,Mending Operator,General,F,2024-09-28,,Kurigram
+E10980,Morjina Uddin,Mending,M2,Mending Operator,General,F,2020-09-10,2026-08-02,Sherpur
+E10981,Hasan Mondal,Mending,M2,Mending Operator,General,M,2026-08-16,,Bogura
+E10984,Nayeem Akter,Mending,M3,Helper,General,M,2020-04-24,2024-12-13,Barishal
+E10985,Rokeya Hossain,Mending,M3,Mending Operator,General,F,2025-01-10,2025-07-23,Bogura
+E10986,Rina Sarker,Mending,M3,Mending Operator,General,F,2025-08-19,2025-12-27,Netrokona
+E10987,Taslima Sarker,Mending,M3,Helper,General,F,2026-01-18,2026-06-18,Kishoreganj
+E10988,Shathi Howlader,Mending,M3,Mending Operator,General,F,2026-07-02,,Mymensingh
+E10989,Shapla Mondal,Mending,M1,Helper,General,F,2024-03-25,,Tangail
+E10990,Ayesha Mia,Mending,M2,Mending Operator,General,F,2021-09-26,,Dhaka
+E10992,Jamal Uddin,Mending,M3,Mending Operator,General,M,2021-03-11,,Rangpur
+E10995,Morjina Rahman,Mending,M1,Mending Operator,General,F,2024-10-12,,Munshiganj
+E10997,Rokeya Khan,Mending,M2,Mending Operator,General,F,2019-11-20,,Noakhali
+E10999,Lipi Howlader,Mending,M3,Mending Operator,General,F,2021-11-03,2025-11-09,Tangail
+E11000,Popy Uddin,Mending,M3,Mending Operator,General,F,2025-11-29,,Rangpur
+E11002,Mukta Prodhan,Mending,M1,Mending Operator,General,F,2021-02-16,,Cumilla
+E11005,Hasan Sarker,Mending,M2,Mending Operator,General,M,2024-12-06,,Dhaka
+E11007,Ayesha Khan,Mending,M3,Mending Operator,General,F,2024-10-30,,Gaibandha
+E11009,Ayesha Sarker,Mending,M1,Helper,General,F,2021-06-04,,Gazipur
+E11010,Sumaiya Ahmed,Mending,M2,Mending Operator,General,F,2024-08-30,2025-09-26,Bhola
+E11011,Shirin Ahmed,Mending,M2,Mending Operator,General,F,2025-10-04,,Dhaka
+E11012,Jesmin Talukder,Mending,M3,Mending Operator,General,F,2019-09-18,2026-05-14,Manikganj
+E11013,Jesmin Bhuiyan,Mending,M3,Mending Operator,General,F,2026-05-28,,Kurigram
+E11016,Jamal Mia,Mending,M1,Mending Operator,General,M,2022-03-01,,Kishoreganj
+E11018,Fatema Mondal,Mending,M2,Mending Operator,General,F,2017-01-08,2025-01-18,Nilphamari
+E11019,Rupa Howlader,Mending,M2,Mending Operator,General,F,2025-02-11,,Bogura
+E11021,Babul Talukder,Mending,M3,Mending Operator,General,M,2021-07-05,,Gaibandha
+E11023,Khadiza Bhuiyan,Mending,M1,Mending Operator,General,F,2020-07-04,,Barishal
+E11025,Shathi Prodhan,Mending,M2,Mending Operator,General,F,2022-07-29,,Sherpur
+E11030,Tanvir Chowdhury,Washing,W1,Washing Operator,General,M,2021-08-22,,Nilphamari
+E11033,Rasel Mollah,Washing,W2,Washing Operator,General,M,2018-09-02,,Dhaka
+E11035,Sabbir Biswas,Washing,W1,Washing Operator,General,M,2023-03-05,,Manikganj
+E11041,Kamal Akter,Washing,W2,Helper,General,M,2023-02-05,2025-08-18,Kurigram
+E11042,Rasel Ahmed,Washing,W2,Washing Operator,General,M,2025-09-09,,Manikganj
+E11045,Mizan Talukder,Washing,W1,Helper,General,M,2023-06-04,,Jamalpur
+E11046,Halima Ahmed,Washing,W2,Washing Operator,General,F,2022-12-30,2025-09-13,Mymensingh
+E11047,Karim Chowdhury,Washing,W2,Washing Operator,General,M,2025-09-25,,Rangpur
+E11049,Liton Islam,Washing,W1,Washing Operator,General,M,2022-07-13,,Faridpur
+E11050,Hasan Ahmed,Washing,W2,Washing Operator,General,M,2017-11-25,2026-01-25,Gazipur
+E11051,Faruk Islam,Washing,W2,Washing Operator,General,M,2026-02-23,2026-09-09,Gaibandha
+E11052,Kamal Prodhan,Washing,W2,Washing Operator,General,M,2026-10-03,,Gaibandha
+E11055,Rasel Begum,Washing,W1,Washing Operator,General,M,2019-04-24,,Gaibandha
+E11057,Kamal Akter,Washing,W2,Washing Operator,General,M,2021-06-07,,Mymensingh
+E11060,Nayeem Khatun,Washing,W1,Helper,General,M,2024-03-09,,Gaibandha
+E11062,Sumaiya Howlader,Washing,W2,Washing Operator,General,F,2024-06-25,,Rangpur
+E11067,Nayeem Biswas,Washing,W1,Helper,General,M,2024-09-15,,Rangpur
+E11070,Kamal Begum,Washing,W2,Washing Operator,General,M,2023-09-22,,Jamalpur
+E11071,Rakib Akter,Washing,W1,Washing Operator,General,M,2018-01-12,,Sherpur
+E11074,Shakil Howlader,Washing,W2,Washing Operator,General,M,2021-04-06,,Gazipur
+E11077,Shakil Biswas,Washing,W1,Washing Operator,General,M,2024-07-16,2025-08-01,Noakhali
+E11078,Babul Sarker,Washing,W1,Washing Operator,General,M,2025-08-27,2026-01-20,Cumilla
+E11079,Mizan Howlader,Washing,W1,Washing Operator,General,M,2026-02-02,,Narsingdi
+E11083,Babul Sheikh,Washing,W2,Washing Operator,General,M,2023-03-27,,Gazipur
+E11084,Mizan Mia,Washing,W1,Washing Operator,General,M,2022-09-02,,Gazipur
+E11086,Masud Bhuiyan,Washing,W2,Washing Operator,General,M,2024-04-19,2025-04-05,Sherpur
+E11087,Rakib Mollah,Washing,W2,Washing Operator,General,M,2025-04-18,,Bogura
+E11089,Alamgir Howlader,Washing,W1,Helper,General,M,2023-02-23,2026-01-25,Dinajpur
+E11090,Rakib Rahman,Washing,W1,Washing Operator,General,M,2026-02-23,,Dhaka
+E11092,Rasel Islam,Washing,W2,Washing Operator,General,M,2021-10-30,,Gazipur
+E11094,Kamal Biswas,Washing,W1,Helper,General,M,2020-07-28,2026-07-12,Gazipur
+E11095,Rahim Mia,Washing,W1,Washing Operator,General,M,2026-08-07,,Barishal
+E11101,Arif Uddin,Washing,W2,Washing Operator,General,M,2024-10-23,,Kishoreganj
+E11105,Ayesha Mia,Washing,W1,Washing Operator,General,F,2023-02-02,,Sirajganj
+E11110,Jahid Bhuiyan,Washing,W2,Washing Operator,General,M,2024-09-23,,Mymensingh
+E11112,Shirin Talukder,Washing,W1,Washing Operator,General,F,2022-09-16,,Manikganj
+E11113,Babul Rahman,Washing,W2,Washing Operator,General,M,2019-10-26,2026-08-06,Bhola
+E11114,Jamal Khatun,Washing,W2,Washing Operator,General,M,2026-09-02,,Dhaka
+E11118,Hasan Mia,Washing,W1,Washing Operator,General,M,2021-10-05,,Bogura
+E11120,Faruk Khatun,Washing,W2,Helper,General,M,2023-10-29,,Mymensingh
+E11122,Hasan Biswas,Washing,W1,Helper,General,M,2020-05-27,,Gazipur
+E11124,Monir Mondal,Washing,W2,Washing Operator,General,M,2024-06-13,2025-05-07,Kishoreganj
+E11125,Mizan Mondal,Washing,W2,Washing Operator,General,M,2025-05-10,2025-12-22,Jamalpur
+E11126,Jahid Ahmed,Washing,W2,Washing Operator,General,M,2026-01-18,2026-10-10,Mymensingh
+E11127,Babul Biswas,Washing,W2,Washing Operator,General,M,2026-10-23,,Narsingdi
+E11130,Sabbir Ahmed,Washing,W1,Washing Operator,General,M,2023-08-01,,Kishoreganj
+E11131,Shakil Bhuiyan,Washing,W2,Helper,General,M,2022-09-21,,Tangail
+E11132,Popy Biswas,Washing,W1,Washing Operator,General,F,2018-02-08,,Jamalpur
+E11133,Sabbir Mia,Washing,W2,Washing Operator,General,M,2024-08-11,,Mymensingh
+E11135,Faruk Ahmed,Washing,W1,Washing Operator,General,M,2024-08-11,2026-10-27,Tangail
+E11136,Jahid Mia,Washing,W1,Washing Operator,General,M,2026-11-16,,Netrokona
+E11138,Shohag Uddin,Washing,W2,Washing Operator,General,M,2018-07-13,2026-05-09,Kurigram
+E11139,Kamal Ahmed,Washing,W2,Washing Operator,General,M,2026-05-16,,Nilphamari
+E11141,Tanvir Sheikh,Washing,W1,Washing Operator,General,M,2023-03-30,,Sirajganj
+E11143,Rakib Talukder,Washing,W2,Washing Operator,General,M,2022-07-24,2025-11-04,Kurigram
+E11144,Halima Mondal,Washing,W2,Washing Operator,General,F,2025-11-14,,Dhaka
+E11145,Mukta Bhuiyan,QC,Q1,QC Inspector,General,F,2024-02-16,2025-05-24,Barishal
+E11146,Sohel Rahman,QC,Q1,QC Inspector,General,M,2025-06-13,,Jamalpur
+E11147,Monir Biswas,QC,Q2,QC Inspector,General,M,2017-03-14,,Kishoreganj
+E11148,Halima Akter,QC,Q1,QC Supervisor,General,F,2023-06-17,,Mymensingh
+E11152,Faruk Sheikh,QC,Q2,QC Inspector,General,M,2022-11-04,2026-07-30,Narsingdi
+E11153,Faruk Mia,QC,Q2,QC Inspector,General,M,2026-08-28,,Gazipur
+E11154,Babul Ahmed,QC,Q1,QC Inspector,General,M,2021-08-04,,Jamalpur
+E11156,Fatema Hossain,QC,Q2,QC Inspector,General,F,2018-04-21,2025-02-16,Tangail
+E11157,Asma Prodhan,QC,Q2,QC Inspector,General,F,2025-03-06,,Nilphamari
+E11159,Moushumi Akter,QC,Q1,QC Inspector,General,F,2024-04-14,2025-04-11,Mymensingh
+E11160,Shirin Akter,QC,Q1,QC Inspector,General,F,2025-05-06,,Cumilla
+E11162,Rehana Mondal,QC,Q2,QC Inspector,General,F,2022-06-30,,Gazipur
+E11164,Popy Uddin,QC,Q1,QC Supervisor,General,F,2024-06-10,,Rangpur
+E11168,Fatema Prodhan,QC,Q2,QC Inspector,General,F,2023-11-03,,Narayanganj
+E11169,Shapla Begum,QC,Q1,QC Inspector,General,F,2022-10-25,,Narayanganj
+E11172,Shohag Ahmed,QC,Q2,QC Inspector,General,M,2023-08-13,2024-12-01,Gazipur
+E11173,Taslima Talukder,QC,Q2,QC Supervisor,General,F,2024-12-29,,Sirajganj
+E11176,Arif Talukder,QC,Q1,QC Supervisor,General,M,2022-07-15,,Kurigram
+E11178,Nasrin Akter,QC,Q2,QC Inspector,General,F,2021-12-26,,Mymensingh
+E11181,Hasan Ahmed,QC,Q1,QC Inspector,General,M,2022-10-02,,Cumilla
+E11182,Asma Sarker,QC,Q2,QC Inspector,General,F,2021-07-31,,Rangpur
+E11185,Morjina Bhuiyan,QC,Q1,QC Inspector,General,F,2021-07-04,,Sherpur
+E11187,Jamal Howlader,QC,Q2,QC Inspector,General,M,2019-03-25,2025-05-28,Cumilla
+E11188,Shathi Bhuiyan,QC,Q2,QC Inspector,General,F,2025-06-10,2025-10-13,Sherpur
+E11189,Jesmin Prodhan,QC,Q2,QC Inspector,General,F,2025-10-21,,Munshiganj
+E11192,Shirin Akter,QC,Q1,QC Inspector,General,F,2024-04-08,2025-02-01,Kishoreganj
+E11193,Faruk Akter,QC,Q1,QC Inspector,General,M,2025-02-13,,Gaibandha
+E11197,Sumaiya Chowdhury,QC,Q2,QC Inspector,General,F,2024-03-29,2026-05-15,Bhola
+E11198,Sohel Biswas,QC,Q2,QC Inspector,General,M,2026-06-04,,Dhaka
+E11201,Jesmin Khan,QC,Q1,QC Inspector,General,F,2022-12-22,2025-09-27,Manikganj
+E11202,Rehana Ahmed,QC,Q1,QC Inspector,General,F,2025-10-20,,Jamalpur
+E11205,Halima Mollah,QC,Q2,QC Inspector,General,F,2024-12-14,2026-01-24,Cumilla
+E11206,Mukta Mia,QC,Q2,QC Inspector,General,F,2026-02-06,,Sirajganj
+E11207,Shohag Chowdhury,QC,Q1,QC Inspector,General,M,2023-12-16,2025-10-19,Tangail
+E11208,Moushumi Rahman,QC,Q1,QC Supervisor,General,F,2025-11-16,,Jamalpur
+E11212,Popy Talukder,QC,Q2,QC Inspector,General,F,2024-08-12,,Bhola
+E11217,Bithi Howlader,QC,Q1,QC Supervisor,General,F,2024-12-04,,Narsingdi
+E11218,Bithi Mondal,QC,Q2,QC Inspector,General,F,2019-08-14,,Mymensingh
+E11219,Ayesha Chowdhury,QC,Q1,QC Supervisor,General,F,2019-08-11,,Rangpur
+E11223,Moushumi Khatun,QC,Q2,QC Supervisor,General,F,2021-11-17,,Jamalpur
+E11226,Nayeem Khan,QC,Q1,QC Inspector,General,M,2020-02-01,2026-10-25,Bogura
+E11227,Rokeya Sheikh,QC,Q1,QC Inspector,General,F,2026-11-17,,Narsingdi
+E11229,Mukta Mollah,QC,Q2,QC Inspector,General,F,2022-03-17,2026-06-13,Dhaka
+E11230,Karim Biswas,QC,Q2,QC Supervisor,General,M,2026-06-16,,Bogura
+E11231,Fatema Khan,QC,Q1,QC Inspector,General,F,2019-07-04,,Tangail
+E11232,Rupa Bhuiyan,QC,Q2,QC Inspector,General,F,2021-11-25,,Gazipur
+E11234,Halima Rahman,QC,Q1,QC Inspector,General,F,2022-04-18,,Mymensingh
+E11236,Fatema Begum,QC,Q2,QC Inspector,General,F,2023-10-08,2026-07-01,Dinajpur
+E11237,Habib Mollah,QC,Q2,QC Inspector,General,M,2026-07-27,,Cumilla
+E11238,Halima Khan,QC,Q1,QC Supervisor,General,F,2017-02-09,,Kishoreganj
+E11240,Rina Biswas,QC,Q2,QC Inspector,General,F,2023-07-25,2026-03-31,Netrokona
+E11241,Asma Islam,QC,Q2,QC Supervisor,General,F,2026-04-17,,Barishal
+E11245,Jesmin Mondal,QC,Q1,QC Inspector,General,F,2023-05-12,,Bhola
+E11248,Jesmin Prodhan,QC,Q2,QC Inspector,General,F,2020-11-04,2025-01-08,Dhaka
+E11249,Sohel Mollah,QC,Q2,QC Inspector,General,M,2025-02-02,,Gazipur
+E11250,Masud Akter,QC,Q1,QC Inspector,General,M,2022-07-12,,Rangpur
+E11253,Monir Rahman,QC,Q2,QC Inspector,General,M,2023-11-03,2025-04-23,Sherpur
+E11254,Shapla Chowdhury,QC,Q2,QC Inspector,General,F,2025-05-21,,Rangpur
+E11258,Taslima Khan,QC,Q1,QC Inspector,General,F,2023-05-31,2025-07-20,Netrokona
+E11259,Jahid Talukder,QC,Q1,QC Inspector,General,M,2025-08-12,,Gaibandha
+E11260,Sumaiya Khan,QC,Q2,QC Supervisor,General,F,2018-07-29,,Munshiganj
+E11261,Rupa Chowdhury,QC,Q1,QC Inspector,General,F,2017-04-13,,Gaibandha
+E11262,Masud Biswas,QC,Q2,QC Supervisor,General,M,2023-04-19,,Kishoreganj
+E11263,Taslima Howlader,QC,Q1,QC Inspector,General,F,2024-09-06,,Netrokona
+E11265,Jesmin Ahmed,QC,Q2,QC Inspector,General,F,2024-09-05,2025-03-12,Kurigram
+E11266,Liton Mia,QC,Q2,QC Inspector,General,M,2025-04-04,2026-11-16,Mymensingh
+E11269,Mizan Hossain,QC,Q1,QC Inspector,General,M,2023-08-05,,Narsingdi
+E11270,Mukta Rahman,QC,Q2,QC Inspector,General,F,2019-10-04,,Sirajganj
+E11272,Rina Mollah,QC,Q1,QC Inspector,General,F,2024-01-27,,Dhaka
+E11274,Hasan Khatun,QC,Q2,QC Inspector,General,M,2023-12-21,2026-09-11,Narsingdi
+E11275,Rokeya Chowdhury,QC,Q2,QC Inspector,General,F,2026-10-01,,Bhola
+E11277,Shapla Sarker,QC,Q1,QC Inspector,General,F,2024-04-30,2025-04-25,Dinajpur
+E11278,Masud Uddin,QC,Q1,QC Inspector,General,M,2025-05-17,2026-03-05,Dinajpur
+E11279,Faruk Islam,QC,Q1,QC Inspector,General,M,2026-03-24,,Dhaka
+E11283,Rina Khatun,QC,Q2,QC Inspector,General,F,2023-01-29,2026-10-21,Dhaka
+E11284,Rina Sarker,QC,Q2,QC Inspector,General,F,2026-11-11,,Kishoreganj
+E11286,Nasrin Islam,QC,Q1,QC Inspector,General,F,2023-11-11,,Dinajpur
+E11289,Jesmin Mondal,QC,Q2,QC Inspector,General,F,2021-06-07,,Gazipur
+E11290,Rokeya Hossain,QC,Q1,QC Inspector,General,F,2022-12-21,,Gazipur
+E11291,Shohag Uddin,QC,Q2,QC Inspector,General,M,2022-09-20,,Rangpur
+E11292,Rehana Bhuiyan,QC,Q1,QC Inspector,General,F,2024-03-26,,Narayanganj
+E11294,Shakil Mia,QC,Q2,QC Inspector,General,M,2021-12-28,2026-01-12,Bogura
+E11295,Rubel Khan,QC,Q2,QC Inspector,General,M,2026-01-23,,Rangpur
+E11296,Hasan Khatun,QC,Q1,QC Inspector,General,M,2021-01-26,,Gazipur
+E11302,Bithi Uddin,QC,Q2,QC Inspector,General,F,2024-06-16,,Rangpur
+E11304,Kamal Rahman,Pressing,P1,Iron Man,General,M,2023-05-04,,Cumilla
+E11306,Arif Begum,Pressing,P2,Iron Man,General,M,2024-04-29,,Netrokona
+E11307,Rina Prodhan,Pressing,P1,Iron Man,General,F,2017-12-01,,Gaibandha
+E11310,Tanvir Islam,Pressing,P2,Iron Man,General,M,2024-08-06,2025-03-18,Mymensingh
+E11311,Hasan Talukder,Pressing,P2,Iron Man,General,M,2025-04-15,,Cumilla
+E11313,Rasel Chowdhury,Pressing,P1,Iron Man,General,M,2022-06-02,2026-04-19,Barishal
+E11314,Nayeem Ahmed,Pressing,P1,Iron Man,General,M,2026-04-27,2026-06-29,Tangail
+E11315,Nayeem Uddin,Pressing,P1,Helper,General,M,2026-07-18,,Mymensingh
+E11317,Kamal Khatun,Pressing,P2,Iron Man,General,M,2024-03-23,,Gaibandha
+E11318,Arif Mia,Pressing,P1,Iron Man,General,M,2024-06-09,,Jamalpur
+E11321,Hasan Bhuiyan,Pressing,P2,Iron Man,General,M,2021-11-03,,Dhaka
+E11322,Taslima Rahman,Pressing,P1,Iron Man,General,F,2023-10-30,,Netrokona
+E11324,Rahim Hossain,Pressing,P2,Helper,General,M,2023-09-28,,Sherpur
+E11326,Mukta Mollah,Pressing,P1,Iron Man,General,F,2024-11-23,2025-10-11,Gaibandha
+E11327,Rahim Islam,Pressing,P1,Iron Man,General,M,2025-10-31,,Sirajganj
+E11328,Liton Biswas,Pressing,P2,Helper,General,M,2023-02-05,,Gaibandha
+E11331,Rupa Khatun,Pressing,P1,Iron Man,General,F,2021-12-31,,Mymensingh
+E11333,Monir Chowdhury,Pressing,P2,Iron Man,General,M,2024-09-11,,Sirajganj
+E11335,Kamal Ahmed,Pressing,P1,Iron Man,General,M,2023-06-07,,Gaibandha
+E11339,Rubel Hossain,Pressing,P2,Iron Man,General,M,2024-05-02,2026-05-05,Noakhali
+E11340,Habib Mollah,Pressing,P2,Iron Man,General,M,2026-05-23,,Nilphamari
+E11341,Hasan Biswas,Pressing,P1,Iron Man,General,M,2023-04-06,,Kishoreganj
+E11345,Lipi Prodhan,Pressing,P2,Iron Man,General,F,2022-08-29,2025-02-10,Narayanganj
+E11346,Rahim Chowdhury,Pressing,P2,Iron Man,General,M,2025-02-21,2025-11-02,Gaibandha
+E11347,Rubel Ahmed,Pressing,P2,Iron Man,General,M,2025-11-17,2026-02-05,Jamalpur
+E11348,Sabbir Hossain,Pressing,P2,Iron Man,General,M,2026-02-26,,Manikganj
+E11352,Rasel Begum,Pressing,P1,Iron Man,General,M,2024-06-03,,Faridpur
+E11356,Liton Prodhan,Pressing,P2,Iron Man,General,M,2024-07-24,,Gazipur
+E11357,Nasrin Bhuiyan,Pressing,P1,Helper,General,F,2021-06-08,2026-10-12,Narayanganj
+E11358,Habib Bhuiyan,Pressing,P1,Iron Man,General,M,2026-10-18,,Faridpur
+E11360,Alamgir Khatun,Pressing,P2,Iron Man,General,M,2018-10-10,,Noakhali
+E11362,Arif Sheikh,Pressing,P1,Helper,General,M,2021-02-14,2025-10-18,Dinajpur
+E11363,Sohel Islam,Pressing,P1,Iron Man,General,M,2025-11-09,,Tangail
+E11364,Jahid Islam,Pressing,P2,Helper,General,M,2017-01-16,,Sirajganj
+E11365,Alamgir Khatun,Pressing,P1,Iron Man,General,M,2020-12-22,,Rangpur
+E11368,Sohel Begum,Pressing,P2,Iron Man,General,M,2017-04-28,,Gazipur
+E11369,Tanvir Rahman,Pressing,P1,Iron Man,General,M,2023-08-05,2025-11-12,Jamalpur
+E11370,Shohag Sheikh,Pressing,P1,Iron Man,General,M,2025-12-06,,Bhola
+E11372,Monir Khatun,Pressing,P2,Iron Man,General,M,2024-03-31,2025-01-31,Mymensingh
+E11373,Hasan Talukder,Pressing,P2,Iron Man,General,M,2025-02-22,,Dhaka
+E11376,Rahim Akter,Pressing,P1,Iron Man,General,M,2018-02-21,,Sirajganj
+E11378,Hasan Mondal,Pressing,P2,Iron Man,General,M,2023-10-29,2025-03-31,Tangail
+E11379,Mizan Mia,Pressing,P2,Helper,General,M,2025-04-10,,Dinajpur
+E11380,Tanvir Mollah,Pressing,P1,Iron Man,General,M,2024-07-21,,Manikganj
+E11381,Habib Uddin,Pressing,P2,Iron Man,General,M,2020-06-13,,Kishoreganj
+E11382,Monir Islam,Pressing,P1,Iron Man,General,M,2021-02-20,,Dhaka
+E11384,Rahim Prodhan,Pressing,P2,Iron Man,General,M,2020-05-17,,Kishoreganj
+E11386,Babul Uddin,Pressing,P1,Iron Man,General,M,2021-11-20,2025-07-29,Netrokona
+E11387,Arif Sarker,Pressing,P1,Iron Man,General,M,2025-08-22,2026-05-21,Rangpur
+E11388,Shakil Mia,Pressing,P1,Helper,General,M,2026-05-24,2026-09-19,Gaibandha
+E11389,Shohag Chowdhury,Pressing,P1,Iron Man,General,M,2026-10-01,,Netrokona
+E11392,Rakib Begum,Pressing,P2,Iron Man,General,M,2024-06-30,,Gazipur
+E11393,Sohel Ahmed,Pressing,P1,Iron Man,General,M,2020-02-29,,Mymensingh
+E11394,Kamal Chowdhury,Pressing,P2,Iron Man,General,M,2023-05-19,,Manikganj
+E11398,Alamgir Khan,Pressing,P1,Iron Man,General,M,2024-07-09,,Narayanganj
+E11400,Shohag Howlader,Pressing,P2,Iron Man,General,M,2023-03-22,,Gazipur
+E11404,Liton Sarker,Pressing,P1,Iron Man,General,M,2024-03-05,,Munshiganj
+E11405,Popy Bhuiyan,Pressing,P2,Helper,General,F,2022-12-10,,Rangpur
+E11409,Faruk Howlader,Pressing,P1,Iron Man,General,M,2024-12-08,2025-01-20,Gazipur
+E11410,Liton Begum,Pressing,P1,Helper,General,M,2025-01-23,2026-02-04,Gaibandha
+E11411,Nasrin Begum,Pressing,P1,Iron Man,General,F,2026-02-19,,Bogura
+E11415,Monir Howlader,Pressing,P2,Iron Man,General,M,2024-10-12,,Gaibandha
+E11417,Rahim Mondal,Pressing,P1,Iron Man,General,M,2018-05-03,2024-12-26,Gaibandha
+E11418,Rahim Mondal,Pressing,P1,Iron Man,General,M,2025-01-19,,Manikganj
+E11419,Hasan Howlader,Pressing,P2,Iron Man,General,M,2019-02-03,,Mymensingh
+E11421,Rubel Islam,Pressing,P1,Iron Man,General,M,2021-06-16,,Narayanganj
+E11424,Habib Khan,Pressing,P2,Helper,General,M,2021-06-05,,Bhola
+E11425,Mizan Khatun,Pressing,P1,Iron Man,General,M,2020-08-14,2025-07-26,Sherpur
+E11426,Lipi Rahman,Pressing,P1,Helper,General,F,2025-08-12,2025-12-24,Sirajganj
+E11427,Halima Mia,Pressing,P1,Iron Man,General,F,2026-01-15,,Dhaka
+E11430,Monir Begum,Pressing,P2,Iron Man,General,M,2022-02-23,2024-12-18,Bogura
+E11431,Mukta Howlader,Pressing,P2,Iron Man,General,F,2025-01-13,2025-07-30,Dhaka
+E11432,Shohag Bhuiyan,Pressing,P2,Iron Man,General,M,2025-08-24,,Bogura
+E11433,Sumaiya Prodhan,Finishing,F1,Helper,General,F,2022-12-15,,Narayanganj
+E11435,Nasrin Sheikh,Finishing,F2,Finishing Operator,General,F,2020-10-22,,Kurigram
+E11438,Rina Mondal,Finishing,F3,Finishing Operator,General,F,2023-06-29,,Mymensingh
+E11440,Asma Ahmed,Finishing,F1,Finishing Operator,General,F,2022-09-27,,Narayanganj
+E11444,Shirin Hossain,Finishing,F2,Finishing Operator,General,F,2023-10-17,,Gaibandha
+E11445,Shirin Ahmed,Finishing,F3,Helper,General,F,2023-03-30,,Dhaka
+E11449,Arif Akter,Finishing,F1,Finishing Operator,General,M,2023-02-26,,Noakhali
+E11451,Ayesha Howlader,Finishing,F2,Finishing Operator,General,F,2023-06-18,,Narayanganj
+E11454,Asma Akter,Finishing,F3,Helper,General,F,2023-03-06,,Mymensingh
+E11455,Shathi Chowdhury,Finishing,F1,Helper,General,F,2023-04-03,,Gazipur
+E11458,Sabbir Begum,Finishing,F2,Helper,General,M,2022-01-15,,Narsingdi
+E11460,Rakib Khatun,Finishing,F3,Finishing Operator,General,M,2024-11-26,2026-09-02,Jamalpur
+E11461,Taslima Khan,Finishing,F3,Finishing Operator,General,F,2026-09-17,,Narsingdi
+E11467,Rokeya Begum,Finishing,F1,Finishing Operator,General,F,2021-04-06,2025-08-21,Jamalpur
+E11468,Asma Sarker,Finishing,F1,Finishing Operator,General,F,2025-09-05,2026-03-27,Dhaka
+E11469,Ayesha Talukder,Finishing,F1,Finishing Operator,General,F,2026-04-01,,Faridpur
+E11470,Sumaiya Begum,Finishing,F2,Finishing Operator,General,F,2020-03-28,,Gazipur
+E11473,Khadiza Mia,Finishing,F3,Finishing Operator,General,F,2024-08-31,,Tangail
+E11475,Shakil Hossain,Finishing,F1,Finishing Operator,General,M,2021-09-20,,Dhaka
+E11476,Alamgir Khatun,Finishing,F2,Finishing Operator,General,M,2023-07-31,2025-07-23,Nilphamari
+E11477,Shathi Akter,Finishing,F2,Finishing Operator,General,F,2025-08-13,,Bhola
+E11478,Kamal Khan,Finishing,F3,Finishing Operator,General,M,2023-06-16,,Gazipur
+E11479,Habib Howlader,Finishing,F1,Helper,General,M,2019-08-24,,Dhaka
+E11482,Halima Sarker,Finishing,F2,Finishing Operator,General,F,2022-11-02,,Barishal
+E11485,Sohel Howlader,Finishing,F3,Finishing Operator,General,M,2019-05-20,2026-08-08,Kishoreganj
+E11486,Mukta Mollah,Finishing,F3,Finishing Operator,General,F,2026-08-30,,Sirajganj
+E11491,Rina Mollah,Finishing,F1,Finishing Operator,General,F,2024-10-05,,Gazipur
+E11493,Nasrin Khatun,Finishing,F2,Helper,General,F,2019-07-23,,Netrokona
+E11496,Fatema Hossain,Finishing,F3,Finishing Operator,General,F,2024-06-12,2025-02-15,Jamalpur
+E11497,Taslima Khatun,Finishing,F3,Finishing Operator,General,F,2025-02-27,,Netrokona
+E11498,Ayesha Sarker,Finishing,F1,Finishing Operator,General,F,2022-01-17,,Barishal
+E11499,Shathi Islam,Finishing,F2,Finishing Operator,General,F,2023-09-04,2026-10-04,Gaibandha
+E11500,Jesmin Mondal,Finishing,F2,Finishing Operator,General,F,2026-10-12,,Rangpur
+E11501,Ayesha Akter,Finishing,F3,Finishing Operator,General,F,2023-03-05,2025-07-18,Munshiganj
+E11502,Rubel Prodhan,Finishing,F3,Finishing Operator,General,M,2025-08-04,,Bhola
+E11504,Mukta Mondal,Finishing,F1,Finishing Operator,General,F,2024-01-30,2026-04-13,Mymensingh
+E11505,Sumaiya Sheikh,Finishing,F1,Finishing Operator,General,F,2026-04-17,2026-06-01,Gaibandha
+E11506,Lipi Talukder,Finishing,F1,Finishing Operator,General,F,2026-06-11,2026-08-04,Bogura
+E11507,Popy Mondal,Finishing,F1,Helper,General,F,2026-08-13,,Gazipur
+E11508,Rokeya Khan,Finishing,F2,Helper,General,F,2024-05-11,2025-09-04,Mymensingh
+E11509,Karim Hossain,Finishing,F2,Finishing Operator,General,M,2025-09-28,,Dhaka
+E11512,Rupa Khatun,Finishing,F3,Finishing Operator,General,F,2024-01-28,,Gazipur
+E11513,Rehana Mollah,Finishing,F1,Finishing Operator,General,F,2024-09-07,2025-09-21,Manikganj
+E11514,Rehana Khan,Finishing,F1,Finishing Operator,General,F,2025-10-15,,Gazipur
+E11516,Khadiza Rahman,Finishing,F2,Finishing Operator,General,F,2019-04-05,2026-09-17,Gazipur
+E11517,Shirin Mia,Finishing,F2,Helper,General,F,2026-10-03,,Nilphamari
+E11520,Rina Begum,Finishing,F3,Finishing Operator,General,F,2022-05-06,,Jamalpur
+E11525,Karim Talukder,Finishing,F1,Finishing Operator,General,M,2022-10-13,2026-05-10,Sirajganj
+E11526,Ayesha Sarker,Finishing,F1,Finishing Operator,General,F,2026-05-22,,Gaibandha
+E11529,Asma Akter,Finishing,F2,Finishing Operator,General,F,2023-06-10,,Dinajpur
+E11531,Masud Mondal,Finishing,F3,Finishing Operator,General,M,2024-02-29,,Narsingdi
+E11533,Shapla Howlader,Finishing,F1,Helper,General,F,2024-10-20,,Rangpur
+E11535,Rina Bhuiyan,Finishing,F2,Finishing Operator,General,F,2018-11-07,,Gazipur
+E11539,Morjina Ahmed,Finishing,F3,Finishing Operator,General,F,2024-08-08,,Netrokona
+E11541,Alamgir Biswas,Finishing,F1,Finishing Operator,General,M,2020-05-01,,Narayanganj
+E11550,Fatema Prodhan,Finishing,F2,Finishing Operator,General,F,2024-03-07,,Narayanganj
+E11551,Rehana Hossain,Finishing,F3,Helper,General,F,2024-05-16,,Tangail
+E11553,Halima Hossain,Finishing,F1,Finishing Operator,General,F,2023-02-22,2025-06-07,Dinajpur
+E11554,Ayesha Chowdhury,Finishing,F1,Helper,General,F,2025-06-28,,Munshiganj
+E11556,Jamal Sheikh,Finishing,F2,Finishing Operator,General,M,2023-02-28,,Bogura
+E11559,Fatema Talukder,Finishing,F3,Helper,General,F,2023-06-30,,Mymensingh
+E11562,Ayesha Biswas,Finishing,F1,Finishing Operator,General,F,2024-05-31,,Gazipur
+E11565,Shirin Uddin,Finishing,F2,Finishing Operator,General,F,2024-07-15,,Dinajpur
+E11566,Shapla Chowdhury,Finishing,F3,Finishing Operator,General,F,2021-01-01,,Munshiganj
+E11568,Shapla Khan,Finishing,F1,Finishing Operator,General,F,2024-07-11,2026-02-20,Gaibandha
+E11569,Shohag Howlader,Finishing,F1,Helper,General,M,2026-03-10,,Bogura
+E11570,Jesmin Mondal,Finishing,F2,Finishing Operator,General,F,2022-10-03,2025-04-17,Jamalpur
+E11571,Rehana Sarker,Finishing,F2,Helper,General,F,2025-05-13,,Gaibandha
+E11574,Nayeem Sarker,Finishing,F3,Finishing Operator,General,M,2023-03-16,,Bogura
+E11576,Rasel Mollah,Finishing,F1,Finishing Operator,General,M,2017-01-13,,Gazipur
+E11578,Rina Sarker,Finishing,F2,Helper,General,F,2024-06-23,,Sirajganj
+E11581,Habib Howlader,Finishing,F3,Finishing Operator,General,M,2021-10-27,,Kishoreganj
+E11582,Habib Bhuiyan,Finishing,F1,Finishing Operator,General,M,2024-07-31,,Sherpur
+E11586,Rasel Hossain,Finishing,F2,Finishing Operator,General,M,2022-09-05,,Kurigram
+E11588,Bithi Khatun,Finishing,F3,Finishing Operator,General,F,2023-01-31,,Nilphamari
+E11589,Asma Howlader,Finishing,F1,Finishing Operator,General,F,2021-01-05,,Barishal
+E11590,Shirin Akter,Finishing,F2,Finishing Operator,General,F,2019-01-02,2026-08-08,Kishoreganj
+E11591,Khadiza Rahman,Finishing,F2,Finishing Operator,General,F,2026-09-05,,Barishal
+E11594,Liton Khatun,Finishing,F3,Finishing Operator,General,M,2022-06-20,,Mymensingh
+E11596,Popy Sarker,Finishing,F1,Finishing Operator,General,F,2023-08-05,,Mymensingh
+E11598,Faruk Howlader,Finishing,F2,Finishing Operator,General,M,2024-07-09,2025-05-15,Bhola
+E11599,Popy Mollah,Finishing,F2,Finishing Operator,General,F,2025-06-05,,Rangpur
+E11600,Rubel Rahman,Finishing,F3,Finishing Operator,General,M,2019-02-09,,Kishoreganj
+E11602,Shirin Sarker,Finishing,F1,Helper,General,F,2024-06-19,,Mymensingh
+E11603,Shirin Islam,Finishing,F2,Finishing Operator,General,F,2016-12-15,2026-06-19,Gazipur
+E11604,Shohag Khan,Finishing,F2,Finishing Operator,General,M,2026-06-28,,Sirajganj
+E11605,Popy Rahman,Finishing,F3,Finishing Operator,General,F,2021-11-12,,Gaibandha
+E11610,Nayeem Uddin,Finishing,F1,Finishing Operator,General,M,2024-04-19,,Bhola
+E11612,Liton Howlader,Finishing,F2,Finishing Operator,General,M,2020-05-11,,Cumilla
+E11613,Fatema Sarker,Finishing,F3,Helper,General,F,2021-02-04,,Narsingdi
+E11614,Arif Khan,Finishing,F1,Finishing Operator,General,M,2024-07-24,,Cumilla
+E11615,Lipi Islam,Finishing,F2,Finishing Operator,General,F,2019-12-28,,Gazipur
+E11616,Masud Howlader,Finishing,F3,Finishing Operator,General,M,2020-10-14,,Bhola
+E11617,Fatema Rahman,Finishing,F1,Finishing Operator,General,F,2021-09-07,,Rangpur
+E11621,Asma Bhuiyan,Finishing,F2,Finishing Operator,General,F,2024-11-15,2026-03-05,Bogura
+E11622,Mukta Sheikh,Finishing,F2,Helper,General,F,2026-03-23,,Mymensingh
+E11625,Nasrin Chowdhury,Finishing,F3,Finishing Operator,General,F,2024-11-25,,Sirajganj
+E11626,Fatema Sarker,Finishing,F1,Finishing Operator,General,F,2017-08-17,,Jamalpur
+E11628,Shirin Chowdhury,Finishing,F2,Finishing Operator,General,F,2021-12-27,2024-12-14,Manikganj
+E11629,Mukta Chowdhury,Finishing,F2,Finishing Operator,General,F,2025-01-05,,Manikganj
+E11633,Hasan Sheikh,Finishing,F3,Helper,General,M,2021-03-05,,Netrokona
+E11635,Shathi Begum,Finishing,F1,Helper,General,F,2024-02-27,,Barishal
+E11636,Rubel Sarker,Finishing,F2,Finishing Operator,General,M,2023-06-29,2025-03-07,Kishoreganj
+E11637,Nasrin Bhuiyan,Finishing,F2,Finishing Operator,General,F,2025-03-28,,Tangail
+E11639,Rina Islam,Finishing,F3,Finishing Operator,General,F,2022-05-11,,Mymensingh
+E11642,Nasrin Ahmed,Finishing,F1,Finishing Operator,General,F,2024-04-21,2025-02-17,Manikganj
+E11643,Masud Islam,Finishing,F1,Finishing Operator,General,M,2025-02-23,,Narsingdi
+E11644,Moushumi Mondal,Finishing,F2,Finishing Operator,General,F,2022-10-03,,Rangpur
+E11645,Kamal Mondal,Finishing,F3,Helper,General,M,2024-10-16,2025-03-14,Bogura
+E11646,Khadiza Islam,Finishing,F3,Finishing Operator,General,F,2025-04-10,,Rangpur
+E11653,Sabbir Prodhan,Finishing,F1,Finishing Operator,General,M,2022-08-28,2025-05-16,Gazipur
+E11654,Nasrin Islam,Finishing,F1,Finishing Operator,General,F,2025-05-31,,Faridpur
+E11657,Halima Sarker,Finishing,F2,Finishing Operator,General,F,2022-07-20,,Dinajpur
+E11658,Popy Sarker,Finishing,F3,Finishing Operator,General,F,2022-12-15,2025-08-10,Tangail
+E11659,Rehana Mollah,Finishing,F3,Finishing Operator,General,F,2025-08-14,2026-07-27,Gazipur
+E11660,Lipi Prodhan,Finishing,F3,Finishing Operator,General,F,2026-08-22,,Cumilla
+E11663,Tanvir Chowdhury,Finishing,F1,Finishing Operator,General,M,2022-08-08,,Jamalpur
+E11664,Khadiza Bhuiyan,Finishing,F2,Finishing Operator,General,F,2023-07-25,,Kurigram
+E11665,Sabbir Biswas,Finishing,F3,Helper,General,M,2022-12-27,,Mymensingh
+E11669,Ayesha Howlader,Packing,PK1,Helper,General,F,2021-02-06,,Sherpur
+E11670,Nasrin Bhuiyan,Packing,PK2,Packer,General,F,2023-07-17,,Rangpur
+E11672,Taslima Bhuiyan,Packing,PK1,Packer,General,F,2024-05-28,2025-08-17,Narayanganj
+E11673,Rokeya Prodhan,Packing,PK1,Packer,General,F,2025-08-21,,Bogura
+E11678,Fatema Rahman,Packing,PK2,Packer,General,F,2023-09-02,,Sherpur
+E11679,Alamgir Bhuiyan,Packing,PK1,Helper,General,M,2017-12-11,,Rangpur
+E11680,Shathi Sheikh,Packing,PK2,Packer,General,F,2018-11-06,,Kishoreganj
+E11684,Rupa Rahman,Packing,PK1,Packer,General,F,2023-01-31,,Netrokona
+E11686,Shirin Mia,Packing,PK2,Packer,General,F,2024-10-28,,Netrokona
+E11689,Shakil Mia,Packing,PK1,Helper,General,M,2023-10-30,,Dinajpur
+E11692,Bithi Akter,Packing,PK2,Helper,General,F,2023-09-16,,Gazipur
+E11697,Khadiza Howlader,Packing,PK1,Packer,General,F,2021-04-05,2025-09-05,Sirajganj
+E11698,Jesmin Mondal,Packing,PK1,Helper,General,F,2025-09-09,2026-01-01,Dinajpur
+E11699,Rasel Mondal,Packing,PK1,Packer,General,M,2026-01-18,2026-11-12,Gazipur
+E11700,Rehana Chowdhury,Packing,PK1,Packer,General,F,2026-11-22,,Dhaka
+E11701,Faruk Howlader,Packing,PK2,Packer,General,M,2022-03-16,,Mymensingh
+E11703,Taslima Biswas,Packing,PK1,Helper,General,F,2023-07-03,,Tangail
+E11705,Sohel Bhuiyan,Packing,PK2,Packer,General,M,2020-02-25,2026-06-01,Gazipur
+E11706,Sumaiya Bhuiyan,Packing,PK2,Packer,General,F,2026-06-22,,Jamalpur
+E11710,Asma Khatun,Packing,PK1,Packer,General,F,2024-06-24,2025-02-27,Dhaka
+E11711,Karim Sarker,Packing,PK1,Packer,General,M,2025-03-19,,Jamalpur
+E11712,Shathi Talukder,Packing,PK2,Packer,General,F,2022-04-11,2026-02-04,Gaibandha
+E11713,Sohel Ahmed,Packing,PK2,Packer,General,M,2026-02-20,,Kurigram
+E11716,Sohel Hossain,Packing,PK1,Packer,General,M,2022-08-16,2025-07-21,Sirajganj
+E11717,Faruk Islam,Packing,PK1,Packer,General,M,2025-08-08,,Jamalpur
+E11719,Jahid Khan,Packing,PK2,Helper,General,M,2023-07-11,2025-12-31,Tangail
+E11720,Mukta Akter,Packing,PK2,Packer,General,F,2026-01-07,,Cumilla
+E11721,Morjina Mia,Packing,PK1,Packer,General,F,2020-11-01,,Sirajganj
+E11723,Moushumi Khan,Packing,PK2,Packer,General,F,2021-02-04,,Bogura
+E11725,Jesmin Chowdhury,Packing,PK1,Packer,General,F,2024-01-02,,Gazipur
+E11726,Rakib Ahmed,Packing,PK2,Helper,General,M,2019-12-02,,Faridpur
+E11728,Nayeem Mondal,Packing,PK1,Packer,General,M,2024-10-03,,Noakhali
+E11729,Alamgir Hossain,Packing,PK2,Helper,General,M,2023-12-04,2026-01-12,Rangpur
+E11730,Halima Bhuiyan,Packing,PK2,Packer,General,F,2026-02-03,,Mymensingh
+E11732,Babul Ahmed,Packing,PK1,Packer,General,M,2024-06-10,,Tangail
+E11735,Rupa Akter,Packing,PK2,Packer,General,F,2023-11-13,,Dhaka
+E11741,Shirin Ahmed,Packing,PK1,Packer,General,F,2024-03-08,,Gaibandha
+E11746,Popy Khan,Packing,PK2,Packer,General,F,2024-02-05,2025-08-31,Netrokona
+E11747,Rasel Bhuiyan,Packing,PK2,Helper,General,M,2025-09-13,,Jamalpur
+E11749,Popy Hossain,Packing,PK1,Packer,General,F,2021-05-26,2025-10-26,Dhaka
+E11750,Nayeem Khan,Packing,PK1,Helper,General,M,2025-10-30,,Noakhali
+E11754,Rahim Mia,Packing,PK2,Packer,General,M,2024-07-28,2026-07-27,Bhola
+E11755,Shakil Prodhan,Packing,PK2,Helper,General,M,2026-08-04,,Tangail
+E11757,Karim Sarker,Packing,PK1,Helper,General,M,2024-01-14,2025-04-23,Barishal
+E11758,Sohel Islam,Packing,PK1,Helper,General,M,2025-05-13,,Tangail
+E11760,Bithi Mia,Packing,PK2,Packer,General,F,2024-04-13,2025-02-24,Sirajganj
+E11761,Mizan Prodhan,Packing,PK2,Packer,General,M,2025-03-25,,Tangail
+E11764,Rehana Talukder,Packing,PK1,Packer,General,F,2024-02-22,,Manikganj
+E11767,Asma Chowdhury,Packing,PK2,Packer,General,F,2024-10-26,,Jamalpur
+E11772,Rasel Hossain,Packing,PK1,Packer,General,M,2023-09-15,2025-06-22,Mymensingh
+E11773,Shohag Ahmed,Packing,PK1,Packer,General,M,2025-07-17,,Bogura
+E11776,Sohel Begum,Packing,PK2,Packer,General,M,2021-03-05,,Nilphamari
+E11778,Monir Mondal,Packing,PK1,Packer,General,M,2024-06-01,2025-01-23,Netrokona
+E11779,Khadiza Khatun,Packing,PK1,Packer,General,F,2025-02-21,,Barishal
+E11781,Masud Islam,Packing,PK2,Packer,General,M,2023-06-22,,Sherpur
+E11782,Shathi Khan,Packing,PK1,Packer,General,F,2021-10-14,2025-05-24,Sherpur
+E11783,Rasel Rahman,Packing,PK1,Packer,General,M,2025-06-06,2026-05-22,Dhaka
+E11784,Moushumi Bhuiyan,Packing,PK1,Packer,General,F,2026-06-02,,Jamalpur
+E11785,Popy Rahman,Packing,PK2,Packer,General,F,2022-04-05,,Cumilla
+E11787,Rokeya Mondal,Packing,PK1,Packer,General,F,2022-11-02,,Nilphamari
+E11789,Nasrin Mollah,Packing,PK2,Packer,General,F,2021-10-12,,Barishal
+E11791,Rahim Akter,Packing,PK1,Packer,General,M,2023-11-29,,Gazipur
+E11792,Asma Bhuiyan,Packing,PK2,Packer,General,F,2024-03-20,,Netrokona
+E11794,Masud Khatun,Packing,PK1,Packer,General,M,2024-01-05,,Narayanganj
+E11796,Rehana Howlader,Packing,PK2,Packer,General,F,2021-08-10,,Sirajganj
+E11797,Tanvir Mollah,Packing,PK1,Packer,General,M,2022-10-21,,Jamalpur
+E11799,Fatema Talukder,Packing,PK2,Helper,General,F,2023-04-10,2026-10-11,Gaibandha
+E11800,Popy Mollah,Packing,PK2,Packer,General,F,2026-10-15,,Barishal
+E11803,Masud Sarker,Packing,PK1,Packer,General,M,2018-03-20,,Sherpur
+E11805,Asma Howlader,Packing,PK2,Packer,General,F,2020-11-26,,Narsingdi
+E11809,Shakil Khatun,Packing,PK1,Packer,General,M,2021-12-06,,Jamalpur
+E11810,Babul Mia,Packing,PK2,Packer,General,M,2021-11-26,,Faridpur
+E11811,Rina Bhuiyan,Packing,PK1,Packer,General,F,2017-07-01,,Tangail
+E11814,Jesmin Sarker,Packing,PK2,Helper,General,F,2024-07-17,2025-01-30,Jamalpur
+E11815,Ayesha Mondal,Packing,PK2,Packer,General,F,2025-02-24,,Mymensingh
+E11817,Sabbir Mollah,Packing,PK1,Packer,General,M,2022-12-25,,Barishal
+E11819,Sohel Sarker,Packing,PK2,Packer,General,M,2017-12-03,,Cumilla
+E11823,Mizan Bhuiyan,Packing,PK1,Packer,General,M,2022-06-12,,Rangpur
+E11824,Ayesha Sheikh,Packing,PK2,Packer,General,F,2020-11-16,,Kishoreganj
+E11825,Bithi Mollah,Packing,PK1,Packer,General,F,2022-06-02,2025-02-07,Gazipur
+E11826,Liton Mondal,Packing,PK1,Helper,General,M,2025-02-20,2026-05-16,Nilphamari
+E11827,Habib Islam,Packing,PK1,Packer,General,M,2026-06-13,,Dinajpur
+E11832,Asma Biswas,Packing,PK2,Packer,General,F,2022-03-23,,Tangail
+E11833,Nayeem Mia,Sample,S1,Sample Supervisor,General,M,2023-07-27,,Gaibandha
+E11836,Taslima Mollah,Sample,S1,Sample Operator,General,F,2024-11-02,,Manikganj
+E11838,Habib Howlader,Sample,S1,Sample Operator,General,M,2021-02-09,,Kurigram
+E11840,Tanvir Bhuiyan,Sample,S1,Sample Supervisor,General,M,2024-05-07,,Manikganj
+E11844,Rupa Akter,Sample,S1,Sample Supervisor,General,F,2022-11-15,,Gaibandha
+E11845,Rahim Islam,Sample,S1,Sample Operator,General,M,2021-05-11,,Tangail
+E11846,Hasan Rahman,Sample,S1,Sample Operator,General,M,2019-06-27,,Mymensingh
+E11847,Lipi Mia,Sample,S1,Sample Operator,General,F,2023-07-03,,Narsingdi
+E11848,Shirin Sheikh,Sample,S1,Sample Operator,General,F,2021-08-28,2025-05-31,Cumilla
+E11849,Morjina Begum,Sample,S1,Sample Operator,General,F,2025-06-16,2026-06-26,Mymensingh
+E11850,Rakib Uddin,Sample,S1,Sample Supervisor,General,M,2026-07-12,,Jamalpur
+E11854,Rahim Khan,Sample,S1,Sample Supervisor,General,M,2023-09-02,,Nilphamari
+E11855,Khadiza Bhuiyan,Sample,S1,Sample Operator,General,F,2018-08-29,2026-05-22,Bhola
+E11856,Rina Hossain,Sample,S1,Sample Operator,General,F,2026-06-18,,Sirajganj
+E11858,Ayesha Mia,Sample,S1,Sample Operator,General,F,2021-05-25,,Rangpur
+E11859,Monir Khatun,Sample,S1,Sample Operator,General,M,2022-06-17,2025-01-27,Jamalpur
+E11860,Tanvir Sheikh,Sample,S1,Sample Operator,General,M,2025-02-18,2026-02-02,Dhaka
+E11861,Jahid Mollah,Sample,S1,Sample Operator,General,M,2026-02-22,,Mymensingh
+E11863,Kamal Akter,Sample,S1,Sample Operator,General,M,2024-10-22,,Narsingdi
+E11864,Jahid Talukder,Sample,S1,Sample Operator,General,M,2023-12-19,,Gaibandha
+E11867,Mukta Bhuiyan,Sample,S1,Sample Operator,General,F,2024-08-01,,Gazipur
+E11869,Mizan Islam,Sample,S1,Sample Operator,General,M,2017-07-08,,Nilphamari
+E11872,Rubel Akter,Sample,S1,Sample Operator,General,M,2023-03-10,2026-06-13,Nilphamari
+E11873,Shapla Talukder,Sample,S1,Sample Operator,General,F,2026-06-30,2026-10-23,Noakhali
+E11874,Morjina Chowdhury,Sample,S1,Sample Operator,General,F,2026-10-26,,Cumilla
+E11875,Nasrin Prodhan,Sample,S1,Sample Operator,General,F,2020-04-01,2025-09-14,Cumilla
+E11876,Rakib Hossain,Sample,S1,Sample Supervisor,General,M,2025-09-28,,Sirajganj
+E11877,Habib Ahmed,Sample,S1,Sample Operator,General,M,2024-03-27,,Gazipur
+E11882,Nayeem Mollah,Sample,S1,Sample Operator,General,M,2024-09-07,,Rangpur
+E11884,Rokeya Akter,Sample,S1,Sample Operator,General,F,2023-07-01,,Netrokona
+E11886,Rubel Chowdhury,Sample,S1,Sample Supervisor,General,M,2024-04-15,,Kurigram
+E11887,Rupa Islam,Sample,S1,Sample Operator,General,F,2024-07-30,,Mymensingh
+E11891,Sabbir Mondal,Sample,S1,Sample Operator,General,M,2019-04-25,,Narayanganj
+E11892,Jesmin Akter,Sample,S1,Sample Supervisor,General,F,2021-02-05,,Noakhali
+E11894,Mizan Islam,Sample,S1,Sample Supervisor,General,M,2023-05-26,,Barishal
+E11896,Asma Mollah,Sample,S1,Sample Operator,General,F,2024-01-31,,Mymensingh
+E11898,Khadiza Khan,Sample,S1,Sample Operator,General,F,2022-04-21,,Mymensingh
+E11899,Shohag Sheikh,Sample,S1,Sample Operator,General,M,2023-12-01,,Jamalpur
+E11900,Nayeem Rahman,Maintenance,MT,Electrician,General,M,2022-12-09,,Gaibandha
+E11902,Rahim Bhuiyan,Maintenance,MT,Electrician,General,M,2024-08-04,,Bhola
+E11904,Rasel Hossain,Maintenance,MT,Mechanic,General,M,2021-04-03,,Mymensingh
+E11905,Hasan Ahmed,Maintenance,MT,Electrician,General,M,2022-02-09,,Rangpur
+E11907,Arif Biswas,Maintenance,MT,Mechanic,General,M,2020-02-06,2026-03-27,Mymensingh
+E11908,Masud Islam,Maintenance,MT,Electrician,General,M,2026-04-07,,Dinajpur
+E11913,Nayeem Mia,Maintenance,MT,Mechanic,General,M,2021-01-30,,Barishal
+E11914,Rakib Chowdhury,Maintenance,MT,Mechanic,General,M,2023-01-02,2026-01-14,Tangail
+E11915,Shohag Sheikh,Maintenance,MT,Mechanic,General,M,2026-02-07,,Sherpur
+E11918,Babul Begum,Maintenance,MT,Mechanic,General,M,2024-09-04,2026-07-27,Jamalpur
+E11919,Rahim Akter,Maintenance,MT,Mechanic,General,M,2026-08-09,,Gaibandha
+E11923,Karim Sheikh,Maintenance,MT,Mechanic,General,M,2022-01-12,,Noakhali
+E11926,Tanvir Mia,Maintenance,MT,Electrician,General,M,2023-03-19,2026-01-11,Kurigram
+E11927,Nayeem Khan,Maintenance,MT,Mechanic,General,M,2026-01-15,2026-10-30,Sirajganj
+E11928,Rakib Sarker,Maintenance,MT,Mechanic,General,M,2026-11-16,,Dhaka
+E11933,Masud Chowdhury,Maintenance,MT,Mechanic,General,M,2020-11-21,2026-01-14,Rangpur
+E11934,Jamal Ahmed,Maintenance,MT,Mechanic,General,M,2026-02-06,,Cumilla
+E11937,Rakib Prodhan,Maintenance,MT,Mechanic,General,M,2022-08-21,,Bogura
+E11941,Shakil Akter,Maintenance,MT,Mechanic,General,M,2023-12-09,,Narayanganj
+E11945,Shakil Akter,Maintenance,MT,Mechanic,General,M,2021-07-06,,Bhola
+E11946,Jahid Islam,Maintenance,MT,Mechanic,General,M,2024-05-16,2025-09-01,Cumilla
+E11947,Rakib Howlader,Maintenance,MT,Mechanic,General,M,2025-09-09,,Kurigram
+E11949,Faruk Chowdhury,Maintenance,MT,Mechanic,General,M,2024-04-22,,Gazipur
+E11952,Bithi Begum,Maintenance,MT,Mechanic,General,F,2022-11-20,,Tangail
+E11955,Liton Khan,Maintenance,MT,Mechanic,General,M,2022-06-22,,Mymensingh
+E11957,Alamgir Sheikh,Maintenance,MT,Mechanic,General,M,2023-05-11,,Kurigram
+E11958,Moushumi Biswas,Maintenance,MT,Mechanic,General,F,2022-09-27,2025-09-17,Kurigram
+E11959,Nayeem Talukder,Maintenance,MT,Electrician,General,M,2025-10-03,,Cumilla
+E11960,Sohel Sarker,Maintenance,MT,Mechanic,General,M,2017-10-14,2025-04-23,Dinajpur
+E11961,Rahim Rahman,Maintenance,MT,Mechanic,General,M,2025-04-26,,Dhaka
+E11964,Nayeem Islam,Maintenance,MT,Mechanic,General,M,2023-08-06,,Gazipur
+E11967,Rakib Islam,Maintenance,MT,Mechanic,General,M,2024-02-10,2026-02-09,Narayanganj
+E11968,Rahim Uddin,Maintenance,MT,Electrician,General,M,2026-03-07,,Mymensingh
+E11973,Nayeem Uddin,Maintenance,MT,Mechanic,General,M,2022-05-13,2026-01-08,Tangail
+E11974,Rakib Ahmed,Maintenance,MT,Mechanic,General,M,2026-01-13,,Gazipur
+E11977,Habib Khatun,Maintenance,MT,Mechanic,General,M,2024-11-04,,Narayanganj
+E11980,Rahim Biswas,Maintenance,MT,Mechanic,General,M,2024-08-07,,Gazipur
+E11981,Kamal Mia,Maintenance,MT,Mechanic,General,M,2017-11-01,2024-12-09,Narsingdi
+E11982,Mizan Sheikh,Maintenance,MT,Electrician,General,M,2025-01-03,2026-04-08,Kishoreganj
+E11983,Mizan Islam,Maintenance,MT,Mechanic,General,M,2026-04-22,,Nilphamari
+E11986,Monir Khatun,Maintenance,MT,Mechanic,General,M,2023-07-26,2025-01-10,Narayanganj
+E11987,Sabbir Bhuiyan,Maintenance,MT,Mechanic,General,M,2025-01-15,,Rangpur
+E11991,Sohel Mia,Maintenance,MT,Mechanic,General,M,2024-12-18,2025-02-10,Rangpur
+E11992,Rasel Biswas,Maintenance,MT,Mechanic,General,M,2025-02-28,,Nilphamari
+E11995,Jamal Howlader,Maintenance,MT,Mechanic,General,M,2024-02-06,2025-06-09,Faridpur
+E11996,Jamal Ahmed,Maintenance,MT,Mechanic,General,M,2025-07-03,,Dhaka
+E12000,Shohag Biswas,Admin,AD,Executive,General,M,2021-09-21,,Mymensingh
+E12003,Jamal Mia,Admin,AD,Executive,General,M,2023-11-05,,Rangpur
+E12005,Monir Uddin,Admin,AD,Executive,General,M,2019-03-30,,Rangpur
+E12008,Hasan Rahman,Admin,AD,Executive,General,M,2020-04-21,,Gazipur
+E12010,Karim Mia,Admin,AD,Executive,General,M,2023-10-29,,Gazipur
+E12013,Monir Ahmed,Admin,AD,Officer,General,M,2023-05-11,,Kurigram
+E12016,Popy Ahmed,Admin,AD,Executive,General,F,2022-10-05,,Mymensingh
+E12022,Liton Prodhan,Admin,AD,Office Assistant,General,M,2023-01-24,,Dhaka
+E12023,Alamgir Uddin,Admin,AD,Executive,General,M,2024-03-12,,Bogura
+E12024,Sabbir Howlader,Admin,AD,Executive,General,M,2019-06-29,,Kurigram
+E12026,Mizan Khan,Admin,AD,Executive,General,M,2020-09-26,2025-05-19,Cumilla
+E12027,Fatema Chowdhury,Admin,AD,Executive,General,F,2025-06-01,,Mymensingh
+E12028,Liton Talukder,Admin,AD,Executive,General,M,2022-07-13,,Cumilla
+E12031,Shohag Rahman,Admin,AD,Executive,General,M,2022-06-02,2025-02-21,Tangail
+E12032,Babul Rahman,Admin,AD,Executive,General,M,2025-03-12,,Dhaka
+E12034,Shapla Uddin,Admin,AD,Executive,General,F,2023-07-05,,Gazipur
+E12038,Karim Mondal,Admin,AD,Officer,General,M,2020-02-27,,Jamalpur
+E12039,Shohag Khatun,Admin,AD,Executive,General,M,2020-11-04,,Nilphamari
+E12040,Monir Sheikh,Admin,AD,Executive,General,M,2023-12-02,2025-11-20,Mymensingh
+E12041,Sabbir Hossain,Admin,AD,Executive,General,M,2025-12-06,,Kishoreganj
+E12043,Rasel Uddin,Admin,AD,Executive,General,M,2022-05-24,,Barishal
+E12044,Alamgir Hossain,Admin,AD,Executive,General,M,2019-09-10,2026-05-22,Mymensingh
+E12045,Shohag Hossain,Admin,AD,Executive,General,M,2026-06-15,,Rangpur
+E12046,Rakib Talukder,Admin,AD,Executive,General,M,2016-12-29,,Barishal
+E12050,Nayeem Howlader,Admin,AD,Executive,General,M,2021-03-24,2025-08-30,Cumilla
+E12051,Tanvir Akter,Admin,AD,Executive,General,M,2025-09-18,,Sherpur
+E12052,Hasan Begum,Admin,AD,Executive,General,M,2020-07-01,,Tangail
+E12053,Tanvir Ahmed,Admin,AD,Officer,General,M,2020-05-18,,Dinajpur
+E12054,Sabbir Islam,Admin,AD,Executive,General,M,2022-02-21,,Dhaka
+E12055,Rubel Biswas,Admin,AD,Office Assistant,General,M,2017-05-03,,Kurigram
+E12057,Nayeem Mia,Admin,AD,Office Assistant,General,M,2022-05-05,,Bogura
+E12059,Monir Sheikh,Admin,AD,Office Assistant,General,M,2021-03-23,,Gaibandha
+E12061,Shohag Uddin,Admin,AD,Executive,General,M,2021-12-07,,Tangail
+E12063,Masud Bhuiyan,Admin,AD,Office Assistant,General,M,2018-03-05,,Tangail
+E12065,Masud Ahmed,Admin,AD,Executive,General,M,2020-07-14,,Jamalpur
+E12066,Sabbir Prodhan,Admin,AD,Executive,General,M,2022-08-26,,Munshiganj
+E12068,Jahid Akter,Admin,AD,Office Assistant,General,M,2024-01-31,2026-01-30,Cumilla
+E12069,Kamal Akter,Admin,AD,Executive,General,M,2026-02-28,,Sirajganj
+E12071,Ayesha Prodhan,Admin,AD,Executive,General,F,2022-04-18,2025-09-04,Noakhali
+E12072,Tanvir Mondal,Admin,AD,Officer,General,M,2025-09-19,,Rangpur
+E12074,Nasrin Mondal,Admin,AD,Executive,General,F,2022-10-24,,Gazipur
+E12075,Rokeya Bhuiyan,Admin,AD,Executive,General,F,2022-02-11,,Dhaka
+E12076,Arif Bhuiyan,Admin,AD,Executive,General,M,2019-12-02,2026-10-21,Munshiganj
+E12077,Rasel Mollah,Admin,AD,Office Assistant,General,M,2026-10-26,,Jamalpur
+E12078,Babul Khatun,Admin,AD,Executive,General,M,2023-08-23,2025-12-17,Gazipur
+E12079,Sabbir Akter,Admin,AD,Executive,General,M,2025-12-30,,Mymensingh
+E12080,Hasan Ahmed,Admin,AD,Officer,General,M,2021-09-07,,Mymensingh
+E12081,Shohag Sheikh,Admin,AD,Officer,General,M,2022-03-02,,Rangpur
+E12084,Monir Begum,Admin,AD,Executive,General,M,2022-02-18,2025-02-18,Sirajganj
+E12085,Jahid Mollah,Admin,AD,Executive,General,M,2025-03-04,,Gazipur

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Absentee AI — Workforce Absence Prediction</title>
+  <meta name="description" content="Absence, lateness, attrition and headcount forecasts for factory management.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231a3a5c'/%3E%3Ctext x='16' y='22' font-size='15' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EAI%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Chart.js (free, from CDN). The app still works without it: charts are replaced by a note. -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="app-header">
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰ Menu</button>
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">AI</div>
+      <div>
+        <h1>Absentee AI</h1>
+        <div class="factory" id="factoryName">Workforce absence prediction</div>
+      </div>
+    </div>
+    <div class="data-status" id="dataStatus">Loading…</div>
+  </header>
+
+  <div class="layout">
+    <nav class="nav" id="nav" aria-label="Screens">
+      <a href="#overview" data-screen="overview"><span class="ico">◉</span>Overview</a>
+      <a href="#headcount" data-screen="headcount"><span class="ico">▦</span>Headcount forecast</a>
+      <a href="#individual" data-screen="individual"><span class="ico">◍</span>Individual risk</a>
+      <a href="#late" data-screen="late"><span class="ico">◷</span>Late arrivals</a>
+      <a href="#chronic" data-screen="chronic"><span class="ico">↗</span>Chronic absentees</a>
+      <a href="#attrition" data-screen="attrition"><span class="ico">⇥</span>Attrition warning</a>
+      <a href="#eid" data-screen="eid"><span class="ico">☾</span>Eid return</a>
+      <a href="#overtime" data-screen="overtime"><span class="ico">＋</span>Overtime need</a>
+      <a href="#anomalies" data-screen="anomalies"><span class="ico">⚠</span>Anomalies</a>
+      <a href="#accuracy" data-screen="accuracy"><span class="ico">✓</span>Model accuracy</a>
+      <a href="#import" data-screen="import"><span class="ico">⇪</span>Import data</a>
+    </nav>
+    <main id="main" tabindex="-1">
+      <div class="loading">Loading…</div>
+    </main>
+  </div>
+
+  <footer class="app-footer">
+    <span>Absentee AI · Workforce absence prediction · <span id="footFactory"></span></span>
+    <span>Built by Md Abid Hassan Mitul · Predictions are estimates — use them with local judgement.</span>
+  </footer>
+</body>
+</html>
