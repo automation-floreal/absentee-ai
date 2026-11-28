@@ -1,82 +1,38 @@
-# Absentee AI — retrain the models and publish the app.
-#
-# Runs when:
-#   * a file is uploaded to data/incoming/ (the Import screen does this)
-#   * every night at 00:00 Dhaka time (18:00 UTC) so forecasts roll forward
-#   * you press "Run workflow" on the Actions tab
-#   * you change the app, scripts or config
-#
-# Settings needed once: Settings -> Pages -> Source: "GitHub Actions".
 name: Retrain and publish
 
 on:
   push:
-    branches: [main]
     paths:
       - "data/incoming/**"
-      - "docs/**"
-      - "scripts/**"
-      - "config.yaml"
-      - ".github/workflows/pipeline.yml"
   schedule:
-    - cron: "0 18 * * *"
+    - cron: "0 18 * * *"   # 00:00 Dhaka every night
   workflow_dispatch:
 
 permissions:
-  contents: write     # commit results back to the repo
-  pages: write        # publish the website
-  id-token: write     # required by deploy-pages
+  contents: write
 
-# One run at a time; a newer upload waits in the queue (it is never lost:
-# every run processes ALL files waiting in data/incoming/).
 concurrency:
-  group: pipeline
+  group: retrain
   cancel-in-progress: false
 
 jobs:
   retrain:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-          cache: pip
 
-      - name: Install libraries
+      - name: Install
         run: pip install -r requirements.txt
 
-      - name: Ingest, train, backtest, export
+      - name: Run pipeline
         run: python scripts/run_pipeline.py
 
-      - name: Commit results back to the repo
-        run: |
-          git config user.name "absentee-ai-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A docs/data data/master data/incoming data/processed data/rejected
-          if git diff --cached --quiet; then
-            echo "Nothing changed."
-          else
-            git commit -m "Retrain: new data and predictions [skip ci]"
-            # someone may have uploaded another file while we were running
-            git pull --rebase origin main
-            git push origin HEAD:main
-          fi
-
-      - name: Package the website
-        uses: actions/upload-pages-artifact@v3
+      - name: Save results to repo
+        uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          path: docs
-
-  deploy:
-    needs: retrain
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Publish to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+          commit_message: "Retrain: update predictions [skip ci]"
+          file_pattern: "docs/data/* data/**"
